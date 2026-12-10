@@ -1,0 +1,176 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --paper-canvas: #EFE5D4;
+    --paper-sheet: #F8F2E7;
+    --paper-ivory: #FCF8F0;
+    --paper-kraft: #DFCEB4;
+    --sage-abyss: #162822;
+    --sage-deep: #203932;
+    --sage-mid: #32544A;
+    --sage-mist: #4C7165;
+    --terra-deep: #A94731;
+    --terra-mid: #CD6A51;
+    --terra-blush: #E89E86;
+    --ink-primary: #18221E;
+    --ink-muted: #4A5B54;
+    --sony-orange: #E25B22;
+    --saa-paper-url: none;
+    --cardstock-grain-url: none;
+  }
+
+  html {
+    /* Intentionally NO global scroll-behavior: smooth so wheel/trackpad scrolling stays instant & 120fps */
+    font-family: "Anuphan", system-ui, -apple-system, sans-serif;
+    background-color: var(--paper-canvas);
+    color: var(--ink-primary);
+    font-feature-settings: "kern" 1, "liga" 1;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: var(--paper-canvas);
+    background-image: var(--saa-paper-url);
+    background-repeat: repeat;
+    background-size: 256px 256px;
+  }
+}
+
+/* Curatorial Thai & Latin Type System */
+.font-display-art {
+  font-family: "Chonburi", "Cormorant Garamond", Georgia, serif;
+  letter-spacing: -0.01em;
+}
+
+.font-editorial {
+  font-family: "Cormorant Garamond", "Trirong", Georgia, serif;
+}
+
+.font-thai-literary {
+  font-family: "Trirong", "Cormorant Garamond", Georgia, serif;
+}
+
+.font-ui-clean {
+  font-family: "Anuphan", system-ui, sans-serif;
+}
+
+.font-mono-tech {
+  font-family: "Space Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Tactile Saa-paper surface with warm ambient folio edge shading (ZERO fixed blend-mode lag!) */
+.saa-folio-surface {
+  background-color: var(--paper-canvas);
+  background-image:
+    radial-gradient(ellipse 85% 50% at 50% 0%, rgba(255, 251, 243, 0.52) 0%, rgba(239, 229, 212, 0) 70%),
+    linear-gradient(90deg, rgba(28, 42, 36, 0.045) 0%, rgba(28, 42, 36, 0) 4%, rgba(28, 42, 36, 0) 96%, rgba(28, 42, 36, 0.045) 100%),
+    var(--saa-paper-url);
+  background-repeat: no-repeat, no-repeat, repeat;
+  background-size: 100% 900px, 100% 100%, 256px 256px;
+}
+
+/* Recessed cut-paper exhibition well (gives the background tangible stepped depth) */
+.recessed-paper-well {
+  background-color: #E7DAC4;
+  background-image:
+    linear-gradient(180deg, rgba(24, 36, 31, 0.04) 0%, rgba(255, 252, 245, 0.18) 100%),
+    var(--saa-paper-url);
+  background-repeat: no-repeat, repeat;
+  background-size: 100% 100%, 256px 256px;
+  border: 1px solid rgba(24, 34, 30, 0.13);
+  box-shadow:
+    inset 0 3px 8px rgba(18, 30, 25, 0.08),
+    inset 0 1px 0 rgba(18, 30, 25, 0.07),
+    0 1px 0 rgba(255, 253, 248, 0.85);
+}
+
+/* Archival Museum Passe-Partout Photo Mat (sharp cut corners, stacked board thickness) */
+.archival-mat {
+  background-color: #FAF5EB;
+  background-image:
+    linear-gradient(165deg, rgba(255, 253, 248, 0.88) 0%, rgba(243, 234, 218, 0.88) 100%),
+    var(--saa-paper-url);
+  background-repeat: no-repeat, repeat;
+  background-size: 100% 100%, 256px 256px;
+  border: 1px solid rgba(24, 34, 30, 0.16);
+  border-radius: 2px;
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.9) inset,
+    0 3px 7px rgba(18, 30, 25, 0.09),
+    0 20px 40px -10px rgba(18, 30, 25, 0.16),
+    5px 5px 0 -1px #E6D8C0,
+    5px 5px 0 0 rgba(24, 34, 30, 0.14),
+    10px 10px 0 -2px #DDD0B6,
+    10px 10px 0 -1px rgba(24, 34, 30, 0.09);
+}
+
+/* 45-degree recessed window cut inside archival mat board */
+.mat-bevel-window {
+  position: relative;
+  border-radius: 1px;
+  box-shadow:
+    inset 0 2px 4px rgba(15, 25, 21, 0.35),
+    0 -1px 0 rgba(24, 34, 30, 0.24),
+    -1px 0 0 rgba(24, 34, 30, 0.20),
+    0 1.5px 0 rgba(255, 255, 255, 0.95),
+    1.5px 0 0 rgba(255, 255, 255, 0.88);
+}
+
+/* Multi-sheet stacked hand-cut paper card */
+.paper-sheet {
+  background-color: #F8F2E7;
+  background-image:
+    linear-gradient(180deg, rgba(255, 253, 249, 0.78) 0%, rgba(246, 238, 224, 0.78) 100%),
+    var(--saa-paper-url);
+  background-repeat: no-repeat, repeat;
+  background-size: 100% 100%, 256px 256px;
+  border: 1px solid rgba(24, 34, 30, 0.16);
+  border-radius: 2px;
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.88) inset,
+    0 14px 30px -10px rgba(18, 30, 25, 0.14),
+    4px 4px 0 -1px #E5D7BF,
+    4px 4px 0 0 rgba(24, 34, 30, 0.12),
+    8px 8px 0 -2px #DACAB0,
+    8px 8px 0 -1px rgba(24, 34, 30, 0.08);
+}
+
+/* Perforated darkroom shutter-log ticket */
+.shutter-ticket {
+  position: relative;
+  background-color: #F9F4EA;
+  border: 1px solid rgba(24, 34, 30, 0.2);
+  border-radius: 2px;
+  box-shadow:
+    3px 3px 0 #E2D3BA,
+    3px 3px 0 1px rgba(24, 34, 30, 0.1);
+}
+
+/* GPU-promoted parallax layer (zero main-thread repaint during scroll) */
+.gpu-parallax-plane {
+  will-change: transform;
+  transform: translate3d(0, 0, 0);
+  backface-visibility: hidden;
+  contain: layout style;
+}
+
+/* Lightweight static sticker shadow (cached once on static resting stickers) */
+.sticker-diecut-shadow {
+  filter: drop-shadow(0px 8px 14px rgba(16, 28, 24, 0.24));
+}
+
+/* Literary Drop Cap for Story Opening */
+.story-dropcap::first-letter {
+  font-family: "Chonburi", "Cormorant Garamond", serif;
+  float: left;
+  font-size: 3.35rem;
+  line-height: 0.88;
+  padding-right: 0.65rem;
+  padding-top: 0.2rem;
+  color: #A94731;
+}
+
+.hairline-rule {
+  border-color: rgba(24, 34, 30, 0.16);
+}
