@@ -131,7 +131,8 @@ export const HomePage: React.FC<HomePageProps> = ({ lang, content, onInspectGear
                       {formatChapterNum(0, lang)}
                     </span>
                     <span className="font-mono-tech text-[11px] text-[#4A5B54]">
-                      {tText(leadStory.location, lang)} · {leadStory.date}
+                      {tText(leadStory.location, lang)} · {leadStory.date} · {leadStory.photos.length}{' '}
+                      {tText(UI_COPY.index.framesCount, lang)}
                     </span>
                   </div>
 
@@ -211,7 +212,8 @@ export const HomePage: React.FC<HomePageProps> = ({ lang, content, onInspectGear
                             {formatChapterNum(chapterIdx, lang)}
                           </span>
                           <span className="font-mono-tech text-[11px] text-[#4A5B54]">
-                            {tText(story.location, lang)} · {story.date}
+                            {tText(story.location, lang)} · {story.date} · {story.photos.length}{' '}
+                            {tText(UI_COPY.index.framesCount, lang)}
                           </span>
                         </div>
 

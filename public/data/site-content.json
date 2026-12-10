@@ -47,8 +47,8 @@
         "en": "Crossing the River: Museum Siam to Wat Arun"
       },
       "subtitle": {
-        "th": "เช้าฟ้าครึ้มๆ เดินดูตึกเก่า ลอดหน้าต่างวัดโพธิ์ แล้วนั่งเรือข้ามฟากไปดูพระปรางค์",
-        "en": "An overcast morning walk past yellow colonial walls, temple corridors, and across the river."
+        "th": "เดินตั้งแต่เก้าโมงเช้า ผ่านตึกเก่า ลอดระเบียงวัดโพธิ์ แล้วลงเรือข้ามฟากไปวัดอรุณฯ",
+        "en": "A full morning walk from Museum Siam through Wat Pho and across the river to Wat Arun."
       },
       "location": {
         "th": "ท่าเตียน & บางกอกใหญ่, กรุงเทพฯ",
@@ -59,12 +59,12 @@
       "motif": "bangkok-street",
       "coverPhotoId": "dsc05294",
       "intro": {
-        "th": "เช้าวันอาทิตย์เดินเริ่มจากแถวมิวเซียมสยาม ฟ้าวันนั้นไม่ค่อยเปิดเท่าไหร่ ออกแนวครึ้มๆ หน่อย แต่ข้อดีคือเดินสบายไม่ร้อนเลย\n\nแวะถ่ายตึกเหลืองกับหอนาฬิกาตรงหัวมุม ก่อนเดินเข้าวัดโพธิ์ไปเรื่อยๆ แล้วค่อยนั่งเรือข้ามฝั่งไปวัดอรุณฯ ช่วงเกือบสิบโมงกว่าๆ",
-        "en": "Started a Sunday morning walk near Museum Siam under soft overcast skies — no harsh midday heat, just easy light for wandering.\n\nStopped by the cream-yellow facade and old clock tower before stepping into Wat Pho, then hopped on the cross-river ferry toward Wat Arun."
+        "th": "เช้าวันอาทิตย์เดินเริ่มจากแถวมิวเซียมสยาม ฟ้าวันนั้นครึ้มๆ หน่อยแต่เดินสบายไม่ร้อนเลย\n\nเก็บภาพมาเรื่อยๆ ตั้งแต่อาคารเก่า หอนาฬิกา เดินวนรอบวัดโพธิ์แทบทุกซุ้ม ก่อนจะลงเรือข้ามฟากไปเดินขึ้นพระปรางค์วัดอรุณฯ จนครบ 35 ภาพของวันนั้น",
+        "en": "Started a Sunday morning walk near Museum Siam under soft overcast skies.\n\nKept shooting all the way through Wat Pho’s quiet courtyards and across the river ferry up onto the steps of Wat Arun — all 35 frames from that morning walk."
       },
       "outro": {
-        "th": "ขากลับข้ามเรือมาฝั่งท่าเตียน ขาเมื่อยเอาเรื่องเหมือนกัน แต่ได้รูปที่ชอบกลับมาหลายใบเลย",
-        "en": "My legs were pretty sore by the ferry ride back, though a handful of frames made the walk worth it."
+        "th": "ขากลับข้ามเรือมาฝั่งท่าเตียน ขาเมื่อยเอาเรื่องเหมือนกัน แต่เดินเพลินมาก",
+        "en": "My legs were sore by the ferry ride back, yet every turn had something worth keeping."
       },
       "photos": [
         {
@@ -75,24 +75,24 @@
             "master": "photos/real/dsc05294-master.jpg"
           },
           "beforeUrl": "photos/real/dsc05294-before.webp",
-          "width": 2400,
-          "height": 1603,
+          "width": 2048,
+          "height": 1369,
           "layout": "before-after",
           "title": {
             "th": "พระปรางค์วัดอรุณฯ ตอนฟ้าครึ้ม",
-            "en": "Wat Arun Under Overcast Skies"
+            "en": "Wat Arun under overcast skies"
           },
           "storyNote": {
-            "th": "รูปนี้ถ่ายย้อนแสงเมฆขาวเข้าไปตรงๆ ตอนเปิดไฟล์ดิบขึ้นมาตัวพระปรางค์จะมืดและจืดมาก เลยลองดึงเงากับเกลี่ยสีในส่วนมืดขึ้นมาให้เห็นลายกระเบื้องเคลือบชัดขึ้น ลองเลื่อนแถบเทียบดูได้เลย",
-            "en": "Shooting straight into bright overcast clouds left the raw file dark across the stonework. Lifting the shadows and grading the contrast brought back the ceramic mosaics — drag the slider to compare."
+            "th": "รูปนี้ถ่ายย้อนแสงเมฆขาวเข้าไปตรงๆ ตอนเปิดไฟล์ดิบขึ้นมาตัวพระปรางค์จะมืดและจืดมาก เลยดึงเงากับเกลี่ยสีขึ้นมาให้เห็นลายกระเบื้องชัดขึ้น ลองเลื่อนแถบเทียบดูได้เลย",
+            "en": "Shot straight into bright clouds, the raw file was quite dark across the stonework. Lifting the shadows brought back all the mosaic detail — slide to compare."
           },
           "caption": {
-            "th": "วัดอรุณราชวรารามฯ เวลา 10:14 น.",
-            "en": "Wat Arun courtyard, 10:14 a.m."
+            "th": "พระปรางค์วัดอรุณฯ ตอนฟ้าครึ้ม",
+            "en": "Wat Arun under overcast skies"
           },
           "locationNote": {
-            "th": "วัดอรุณฯ",
-            "en": "Wat Arun"
+            "th": "ท่าเตียน & บางกอกใหญ่",
+            "en": "Tha Tien & Bangkok Yai"
           },
           "exif": {
             "camera": "Sony α6000",
@@ -105,30 +105,102 @@
           }
         },
         {
+          "id": "dsc05144",
+          "urls": {
+            "thumb": "photos/real/dsc05144-thumb.webp",
+            "display": "photos/real/dsc05144-display.webp",
+            "master": "photos/real/dsc05144-master.jpg"
+          },
+          "width": 1368,
+          "height": 2048,
+          "layout": "split-left",
+          "title": {
+            "th": "หน้าตึกมิวเซียมสยาม",
+            "en": "Entrance lawn at Museum Siam"
+          },
+          "storyNote": {
+            "th": "คนเริ่มทยอยเดินเข้าชมตึกเก่าสีเหลืองครีมตั้งแต่เช้า ผ่านประติมากรรมโค้งสีดำตรงสนามหญ้าหน้าตึก",
+            "en": "Visitors strolling across the front lawn past the black arch sculpture at Museum Siam."
+          },
+          "caption": {
+            "th": "หน้าตึกมิวเซียมสยาม",
+            "en": "Entrance lawn at Museum Siam"
+          },
+          "locationNote": {
+            "th": "ท่าเตียน & บางกอกใหญ่",
+            "en": "Tha Tien & Bangkok Yai"
+          },
+          "exif": {
+            "camera": "Sony α6000",
+            "lens": "E PZ 16-50mm F3.5-5.6 OSS",
+            "focalLength": "33mm",
+            "aperture": "f/6.3",
+            "shutter": "1/250s",
+            "iso": "ISO 250",
+            "dateTaken": "2026-10-11"
+          }
+        },
+        {
+          "id": "dsc05146",
+          "urls": {
+            "thumb": "photos/real/dsc05146-thumb.webp",
+            "display": "photos/real/dsc05146-display.webp",
+            "master": "photos/real/dsc05146-master.jpg"
+          },
+          "width": 1368,
+          "height": 2048,
+          "layout": "split-right",
+          "title": {
+            "th": "มุมเงยข้างตึกมิวเซียมสยาม",
+            "en": "Neo-classical corner facade"
+          },
+          "storyNote": {
+            "th": "ลองแหงนกล้องมองเส้นสายหน้าต่างไม้บานเกล็ดสีน้ำตาลตัดกับฟ้าเมฆขาว",
+            "en": "Looking up along the shuttered windows and stucco cornice against bright clouds."
+          },
+          "caption": {
+            "th": "มุมเงยข้างตึกมิวเซียมสยาม",
+            "en": "Neo-classical corner facade"
+          },
+          "locationNote": {
+            "th": "ท่าเตียน & บางกอกใหญ่",
+            "en": "Tha Tien & Bangkok Yai"
+          },
+          "exif": {
+            "camera": "Sony α6000",
+            "lens": "E PZ 16-50mm F3.5-5.6 OSS",
+            "focalLength": "18mm",
+            "aperture": "f/5.6",
+            "shutter": "1/250s",
+            "iso": "ISO 100",
+            "dateTaken": "2026-10-11"
+          }
+        },
+        {
           "id": "dsc05167",
           "urls": {
             "thumb": "photos/real/dsc05167-thumb.webp",
             "display": "photos/real/dsc05167-display.webp",
             "master": "photos/real/dsc05167-master.jpg"
           },
-          "width": 2400,
-          "height": 1603,
-          "layout": "split-left",
+          "width": 2048,
+          "height": 1369,
+          "layout": "center-note",
           "title": {
-            "th": "ตึกเหลืองมิวเซียมสยาม",
-            "en": "Museum Siam Facade"
+            "th": "อาคารมิวเซียมสยามเต็มหน้า",
+            "en": "Museum Siam main building"
           },
           "storyNote": {
-            "th": "เดินออกมาจากสถานีสนามไชยก็เจอตึกนี้เลย สีครีมตัดกับหลังคากระเบื้องแดงดูคลาสสิกดี โชคดีที่จังหวะกดถ่ายไม่มีรถบังหน้าตึก",
-            "en": "Stepping up from Sanam Chai station, the cream-yellow facade and red tiled roof still catch your eye immediately."
+            "th": "ถอยออกมามุมกว้างเก็บหน้าตึกทั้งหลัง สีครีมกับหลังคาสีแดงอิฐดูคลาสสิกดี",
+            "en": "Stepped back to frame the full cream facade and terracotta roof."
           },
           "caption": {
-            "th": "มิวเซียมสยาม ช่วงเก้าโมงกว่า",
-            "en": "Museum Siam around 9:20 a.m."
+            "th": "อาคารมิวเซียมสยามเต็มหน้า",
+            "en": "Museum Siam main building"
           },
           "locationNote": {
-            "th": "สนามไชย",
-            "en": "Sanam Chai"
+            "th": "ท่าเตียน & บางกอกใหญ่",
+            "en": "Tha Tien & Bangkok Yai"
           },
           "exif": {
             "camera": "Sony α6000",
@@ -141,30 +213,102 @@
           }
         },
         {
+          "id": "dsc05171",
+          "urls": {
+            "thumb": "photos/real/dsc05171-thumb.webp",
+            "display": "photos/real/dsc05171-display.webp",
+            "master": "photos/real/dsc05171-master.jpg"
+          },
+          "width": 1368,
+          "height": 2048,
+          "layout": "full",
+          "title": {
+            "th": "หอระฆังแดงขาวหัวมุมถนน",
+            "en": "Red-and-white belfry tower"
+          },
+          "storyNote": {
+            "th": "เดินเลยออกมาเจอหอทรงไทยสีขาวตัดแดงแทรกอยู่หลังพุ่มไม้ริมถนน",
+            "en": "A red-and-white tiered tower rising behind street trees along the walk."
+          },
+          "caption": {
+            "th": "หอระฆังแดงขาวหัวมุมถนน",
+            "en": "Red-and-white belfry tower"
+          },
+          "locationNote": {
+            "th": "ท่าเตียน & บางกอกใหญ่",
+            "en": "Tha Tien & Bangkok Yai"
+          },
+          "exif": {
+            "camera": "Sony α6000",
+            "lens": "E PZ 16-50mm F3.5-5.6 OSS",
+            "focalLength": "48mm",
+            "aperture": "f/5.6",
+            "shutter": "1/250s",
+            "iso": "ISO 100",
+            "dateTaken": "2026-10-11"
+          }
+        },
+        {
+          "id": "dsc05173",
+          "urls": {
+            "thumb": "photos/real/dsc05173-thumb.webp",
+            "display": "photos/real/dsc05173-display.webp",
+            "master": "photos/real/dsc05173-master.jpg"
+          },
+          "width": 2048,
+          "height": 1368,
+          "layout": "split-left",
+          "title": {
+            "th": "กำแพงขาวและหลังคาวัดโพธิ์",
+            "en": "White temple wall & gable roof"
+          },
+          "storyNote": {
+            "th": "แนวกำแพงปูนสีขาวทอดยาวขนานกับหลังคาวิหารสีแดงส้ม",
+            "en": "Sweeping white temple wall running beneath layered red-and-green tiled roofs."
+          },
+          "caption": {
+            "th": "กำแพงขาวและหลังคาวัดโพธิ์",
+            "en": "White temple wall & gable roof"
+          },
+          "locationNote": {
+            "th": "ท่าเตียน & บางกอกใหญ่",
+            "en": "Tha Tien & Bangkok Yai"
+          },
+          "exif": {
+            "camera": "Sony α6000",
+            "lens": "E PZ 16-50mm F3.5-5.6 OSS",
+            "focalLength": "22mm",
+            "aperture": "f/5.6",
+            "shutter": "1/250s",
+            "iso": "ISO 125",
+            "dateTaken": "2026-10-11"
+          }
+        },
+        {
           "id": "dsc05175",
           "urls": {
             "thumb": "photos/real/dsc05175-thumb.webp",
             "display": "photos/real/dsc05175-display.webp",
             "master": "photos/real/dsc05175-master.jpg"
           },
-          "width": 1603,
-          "height": 2400,
+          "width": 1369,
+          "height": 2048,
           "layout": "split-right",
           "title": {
             "th": "หอนาฬิกาขาว-แดง",
-            "en": "White & Red Clock Tower"
+            "en": "White & red clock tower"
           },
           "storyNote": {
-            "th": "ชอบทรงตึกหอนาฬิกาตรงนี้มาก สีขาวตัดขอบแดงดูเด่นท่ามกลางเมฆครึ้มๆ เลยซูมสุดระยะ 49mm เก็บรายละเอียดหน้าปัดนาฬิกาเอาไว้",
-            "en": "Liked how the crisp white tower with red trim stood out against gray clouds, zoomed in near 50mm."
+            "th": "ชอบทรงหอนาฬิกาตรงนี้มาก ซูมเข้าเกือบสุดระยะเก็บลายปูนปั้นกับหน้าปัดนาฬิกา",
+            "en": "Zoomed in to catch the stucco tiers and clock face against soft overcast clouds."
           },
           "caption": {
-            "th": "ระหว่างทางเดินไปวัดโพธิ์",
-            "en": "Along the street heading toward Wat Pho."
+            "th": "หอนาฬิกาขาว-แดง",
+            "en": "White & red clock tower"
           },
           "locationNote": {
-            "th": "พระนคร",
-            "en": "Phra Nakhon"
+            "th": "ท่าเตียน & บางกอกใหญ่",
+            "en": "Tha Tien & Bangkok Yai"
           },
           "exif": {
             "camera": "Sony α6000",
@@ -177,30 +321,246 @@
           }
         },
         {
+          "id": "dsc05178",
+          "urls": {
+            "thumb": "photos/real/dsc05178-thumb.webp",
+            "display": "photos/real/dsc05178-display.webp",
+            "master": "photos/real/dsc05178-master.jpg"
+          },
+          "width": 1368,
+          "height": 2048,
+          "layout": "center-note",
+          "title": {
+            "th": "ยอดเจดีย์พ้นแนวกำแพง",
+            "en": "Chedi tip above the white wall"
+          },
+          "storyNote": {
+            "th": "เดินเลียบกำแพงไปเรื่อยๆ เห็นยอดเจดีย์ประดับกระเบื้องโผล่พ้นขึ้นมาด้านขวา",
+            "en": "A porcelain-clad chedi peeking above the sloped white courtyard wall."
+          },
+          "caption": {
+            "th": "ยอดเจดีย์พ้นแนวกำแพง",
+            "en": "Chedi tip above the white wall"
+          },
+          "locationNote": {
+            "th": "ท่าเตียน & บางกอกใหญ่",
+            "en": "Tha Tien & Bangkok Yai"
+          },
+          "exif": {
+            "camera": "Sony α6000",
+            "lens": "E PZ 16-50mm F3.5-5.6 OSS",
+            "focalLength": "33mm",
+            "aperture": "f/5.6",
+            "shutter": "1/250s",
+            "iso": "ISO 100",
+            "dateTaken": "2026-10-11"
+          }
+        },
+        {
+          "id": "dsc05179",
+          "urls": {
+            "thumb": "photos/real/dsc05179-thumb.webp",
+            "display": "photos/real/dsc05179-display.webp",
+            "master": "photos/real/dsc05179-master.jpg"
+          },
+          "width": 1369,
+          "height": 2048,
+          "layout": "full",
+          "title": {
+            "th": "พระมหาเจดีย์สี่รัชกาล",
+            "en": "Four Great Chedis of Wat Pho"
+          },
+          "storyNote": {
+            "th": "กิ่งไม้ด้านบนช่วยบังแสงฟ้าขาวพอดี ทำให้ลวดลายกระเบื้องสีบนเจดีย์เด่นขึ้นมา",
+            "en": "Tree branches framing the tiled spires of the Royal Chedis inside Wat Pho."
+          },
+          "caption": {
+            "th": "พระมหาเจดีย์สี่รัชกาล",
+            "en": "Four Great Chedis of Wat Pho"
+          },
+          "locationNote": {
+            "th": "ท่าเตียน & บางกอกใหญ่",
+            "en": "Tha Tien & Bangkok Yai"
+          },
+          "exif": {
+            "camera": "Sony α6000",
+            "lens": "E PZ 16-50mm F3.5-5.6 OSS",
+            "focalLength": "33mm",
+            "aperture": "f/5.6",
+            "shutter": "1/250s",
+            "iso": "ISO 100",
+            "dateTaken": "2026-10-11"
+          }
+        },
+        {
+          "id": "dsc05182",
+          "urls": {
+            "thumb": "photos/real/dsc05182-thumb.webp",
+            "display": "photos/real/dsc05182-display.webp",
+            "master": "photos/real/dsc05182-master.jpg"
+          },
+          "width": 1368,
+          "height": 2048,
+          "layout": "split-left",
+          "title": {
+            "th": "เจดีย์รายหน้าหลังคาพระวิหาร",
+            "en": "Smaller chedi before the viharn"
+          },
+          "storyNote": {
+            "th": "มุมมองย้อนขึ้นไปเห็นยอดช่อฟ้าหน้าจั่วซ้อนอยู่ข้างหลังเจดีย์องค์เล็ก",
+            "en": "Layered gilded gables rising behind a mosaic-covered stupa."
+          },
+          "caption": {
+            "th": "เจดีย์รายหน้าหลังคาพระวิหาร",
+            "en": "Smaller chedi before the viharn"
+          },
+          "locationNote": {
+            "th": "ท่าเตียน & บางกอกใหญ่",
+            "en": "Tha Tien & Bangkok Yai"
+          },
+          "exif": {
+            "camera": "Sony α6000",
+            "lens": "E PZ 16-50mm F3.5-5.6 OSS",
+            "focalLength": "35mm",
+            "aperture": "f/5.6",
+            "shutter": "1/250s",
+            "iso": "ISO 100",
+            "dateTaken": "2026-10-11"
+          }
+        },
+        {
+          "id": "dsc05184",
+          "urls": {
+            "thumb": "photos/real/dsc05184-thumb.webp",
+            "display": "photos/real/dsc05184-display.webp",
+            "master": "photos/real/dsc05184-master.jpg"
+          },
+          "width": 1368,
+          "height": 2048,
+          "layout": "split-right",
+          "title": {
+            "th": "ทางเดินข้างพระมหาเจดีย์",
+            "en": "Pathway beside the chedis"
+          },
+          "storyNote": {
+            "th": "นักท่องเที่ยวเดินกางร่มและถือหมวกผ่านทางเดินหินแคบๆ ระหว่างองค์เจดีย์",
+            "en": "Visitors walking slowly along the narrow stone aisle between stupas."
+          },
+          "caption": {
+            "th": "ทางเดินข้างพระมหาเจดีย์",
+            "en": "Pathway beside the chedis"
+          },
+          "locationNote": {
+            "th": "ท่าเตียน & บางกอกใหญ่",
+            "en": "Tha Tien & Bangkok Yai"
+          },
+          "exif": {
+            "camera": "Sony α6000",
+            "lens": "E PZ 16-50mm F3.5-5.6 OSS",
+            "focalLength": "31mm",
+            "aperture": "f/5.6",
+            "shutter": "1/250s",
+            "iso": "ISO 200",
+            "dateTaken": "2026-10-11"
+          }
+        },
+        {
+          "id": "dsc05187",
+          "urls": {
+            "thumb": "photos/real/dsc05187-thumb.webp",
+            "display": "photos/real/dsc05187-display.webp",
+            "master": "photos/real/dsc05187-master.jpg"
+          },
+          "width": 1368,
+          "height": 2048,
+          "layout": "center-note",
+          "title": {
+            "th": "ตุ๊กตาอับเฉาจีนเฝ้าซุ้ม",
+            "en": "Stone Chinese guardian"
+          },
+          "storyNote": {
+            "th": "รูปปั้นหินแกะสลักนักรบจีนยืนเฝ้าอยู่หน้าประตูซุ้มเจดีย์ประดับกระเบื้อง",
+            "en": "Carved stone Chinese warrior standing guard beside a mosaic pavilion."
+          },
+          "caption": {
+            "th": "ตุ๊กตาอับเฉาจีนเฝ้าซุ้ม",
+            "en": "Stone Chinese guardian"
+          },
+          "locationNote": {
+            "th": "ท่าเตียน & บางกอกใหญ่",
+            "en": "Tha Tien & Bangkok Yai"
+          },
+          "exif": {
+            "camera": "Sony α6000",
+            "lens": "E PZ 16-50mm F3.5-5.6 OSS",
+            "focalLength": "50mm",
+            "aperture": "f/5.6",
+            "shutter": "1/250s",
+            "iso": "ISO 200",
+            "dateTaken": "2026-10-11"
+          }
+        },
+        {
+          "id": "dsc05188",
+          "urls": {
+            "thumb": "photos/real/dsc05188-thumb.webp",
+            "display": "photos/real/dsc05188-display.webp",
+            "master": "photos/real/dsc05188-master.jpg"
+          },
+          "width": 1368,
+          "height": 2048,
+          "layout": "full",
+          "title": {
+            "th": "ยักษ์จีนข้างเสาโคมไฟ",
+            "en": "Stone guardian & lamp post"
+          },
+          "storyNote": {
+            "th": "เก็บรายละเอียดลายชุดเกราะหินแกะสลักในมุมใกล้ขึ้นอีกนิด",
+            "en": "Closer detail of the weathered stone armor and spear."
+          },
+          "caption": {
+            "th": "ยักษ์จีนข้างเสาโคมไฟ",
+            "en": "Stone guardian & lamp post"
+          },
+          "locationNote": {
+            "th": "ท่าเตียน & บางกอกใหญ่",
+            "en": "Tha Tien & Bangkok Yai"
+          },
+          "exif": {
+            "camera": "Sony α6000",
+            "lens": "E PZ 16-50mm F3.5-5.6 OSS",
+            "focalLength": "41mm",
+            "aperture": "f/5.6",
+            "shutter": "1/250s",
+            "iso": "ISO 160",
+            "dateTaken": "2026-10-11"
+          }
+        },
+        {
           "id": "dsc05196",
           "urls": {
             "thumb": "photos/real/dsc05196-thumb.webp",
             "display": "photos/real/dsc05196-display.webp",
             "master": "photos/real/dsc05196-master.jpg"
           },
-          "width": 1603,
-          "height": 2400,
+          "width": 1369,
+          "height": 2048,
           "layout": "split-left",
           "title": {
             "th": "ระเบียงคดพระพุทธรูปทอง",
-            "en": "Golden Buddhas Along the Cloister"
+            "en": "Golden Buddhas along the cloister"
           },
           "storyNote": {
-            "th": "เข้ามาในระเบียงคดวัดโพธิ์แล้วเงียบมาก ลมเย็นพัดผ่านตลอด แสงสะท้อนสีทองจากองค์พระที่เรียงยาวไปสุดทางกับเพดานสีแดงลายดอกไม้เข้ากันสุดๆ",
-            "en": "Quiet and breezy inside Wat Pho's cloister — a long row of gilded Buddhas beneath painted red rafters."
+            "th": "เข้ามาในระเบียงคดแล้วเงียบมาก ลมพัดเย็นตลอด แสงสีทองจากองค์พระตัดกับเพดานแดงลายดอกไม้สวยมาก",
+            "en": "Quiet and breezy along the cloister — gilded Buddhas lined up beneath painted red rafters."
           },
           "caption": {
-            "th": "พระระเบียง วัดพระเชตุพนฯ",
-            "en": "Wat Pho cloister gallery."
+            "th": "ระเบียงคดพระพุทธรูปทอง",
+            "en": "Golden Buddhas along the cloister"
           },
           "locationNote": {
-            "th": "วัดโพธิ์",
-            "en": "Wat Pho"
+            "th": "ท่าเตียน & บางกอกใหญ่",
+            "en": "Tha Tien & Bangkok Yai"
           },
           "exif": {
             "camera": "Sony α6000",
@@ -213,30 +573,138 @@
           }
         },
         {
+          "id": "dsc05197",
+          "urls": {
+            "thumb": "photos/real/dsc05197-thumb.webp",
+            "display": "photos/real/dsc05197-display.webp",
+            "master": "photos/real/dsc05197-master.jpg"
+          },
+          "width": 1368,
+          "height": 2048,
+          "layout": "split-right",
+          "title": {
+            "th": "พระพุทธรูปเรียงแถวมุมใกล้",
+            "en": "Cloister Buddhas up close"
+          },
+          "storyNote": {
+            "th": "ขยับเข้ามาใกล้ขึ้นอีกหน่อย โฟกัสที่องค์หน้าสุดแล้วปล่อยให้องค์ถัดๆ ไปค่อยๆ เบลอตามแนวลึก",
+            "en": "Stepped closer at 50mm so the row recedes gently along the wall."
+          },
+          "caption": {
+            "th": "พระพุทธรูปเรียงแถวมุมใกล้",
+            "en": "Cloister Buddhas up close"
+          },
+          "locationNote": {
+            "th": "ท่าเตียน & บางกอกใหญ่",
+            "en": "Tha Tien & Bangkok Yai"
+          },
+          "exif": {
+            "camera": "Sony α6000",
+            "lens": "E PZ 16-50mm F3.5-5.6 OSS",
+            "focalLength": "50mm",
+            "aperture": "f/5.6",
+            "shutter": "1/250s",
+            "iso": "ISO 640",
+            "dateTaken": "2026-10-11"
+          }
+        },
+        {
+          "id": "dsc05202",
+          "urls": {
+            "thumb": "photos/real/dsc05202-thumb.webp",
+            "display": "photos/real/dsc05202-display.webp",
+            "master": "photos/real/dsc05202-master.jpg"
+          },
+          "width": 1368,
+          "height": 2048,
+          "layout": "center-note",
+          "title": {
+            "th": "จั่วหลังคาซ้อนหน้ามุข",
+            "en": "Layered temple gables"
+          },
+          "storyNote": {
+            "th": "ชอบจังหวะเส้นหลังคาสามชั้นที่ลดหลั่นกันลงมาในแสงนุ่มๆ",
+            "en": "Three cascading tiled roofs under soft diffused daylight."
+          },
+          "caption": {
+            "th": "จั่วหลังคาซ้อนหน้ามุข",
+            "en": "Layered temple gables"
+          },
+          "locationNote": {
+            "th": "ท่าเตียน & บางกอกใหญ่",
+            "en": "Tha Tien & Bangkok Yai"
+          },
+          "exif": {
+            "camera": "Sony α6000",
+            "lens": "E PZ 16-50mm F3.5-5.6 OSS",
+            "focalLength": "33mm",
+            "aperture": "f/5.6",
+            "shutter": "1/250s",
+            "iso": "ISO 100",
+            "dateTaken": "2026-10-11"
+          }
+        },
+        {
+          "id": "dsc05204",
+          "urls": {
+            "thumb": "photos/real/dsc05204-thumb.webp",
+            "display": "photos/real/dsc05204-display.webp",
+            "master": "photos/real/dsc05204-master.jpg"
+          },
+          "width": 1368,
+          "height": 2048,
+          "layout": "full",
+          "title": {
+            "th": "เสาขาวหน้าพระอุโบสถ",
+            "en": "Tall white colonnade"
+          },
+          "storyNote": {
+            "th": "แนวเสาปูนสีขาวสูงเรียงตัวรับกับช่อฟ้าใบระกาสีทองข้างบน",
+            "en": "Tall whitewashed pillars leading the eye up to the red and gold gable."
+          },
+          "caption": {
+            "th": "เสาขาวหน้าพระอุโบสถ",
+            "en": "Tall white colonnade"
+          },
+          "locationNote": {
+            "th": "ท่าเตียน & บางกอกใหญ่",
+            "en": "Tha Tien & Bangkok Yai"
+          },
+          "exif": {
+            "camera": "Sony α6000",
+            "lens": "E PZ 16-50mm F3.5-5.6 OSS",
+            "focalLength": "23mm",
+            "aperture": "f/5.6",
+            "shutter": "1/250s",
+            "iso": "ISO 125",
+            "dateTaken": "2026-10-11"
+          }
+        },
+        {
           "id": "dsc05215",
           "urls": {
             "thumb": "photos/real/dsc05215-thumb.webp",
             "display": "photos/real/dsc05215-display.webp",
             "master": "photos/real/dsc05215-master.jpg"
           },
-          "width": 1603,
-          "height": 2400,
-          "layout": "split-right",
+          "width": 1369,
+          "height": 2048,
+          "layout": "split-left",
           "title": {
-            "th": "มองลอดหน้าต่างออกไป",
-            "en": "Framed Through a White Window"
+            "th": "มองลอดบานหน้าต่างออกไป",
+            "en": "Framed through a white window"
           },
           "storyNote": {
-            "th": "เดินผ่านบานหน้าต่างไม้สีขาวที่เปิดแง้มไว้ พอหันไปมองเห็นยอดช่อฟ้าพระวิหารอยู่ข้างนอกพอดี เหมือนกรอบรูปซ้อนกรอบรูปอีกที",
-            "en": "Passing an open white wooden shutter, the gilded temple gable framed itself neatly outside."
+            "th": "เดินผ่านหน้าต่างไม้ที่เปิดแง้มไว้ พอหันไปมองเห็นหลังคาวิหารด้านนอกกรอบพอดี",
+            "en": "An open white wooden shutter framing the gilded roof outside."
           },
           "caption": {
-            "th": "มุมเงียบๆ ในวัดโพธิ์",
-            "en": "A quiet corner inside Wat Pho."
+            "th": "มองลอดบานหน้าต่างออกไป",
+            "en": "Framed through a white window"
           },
           "locationNote": {
-            "th": "วัดโพธิ์",
-            "en": "Wat Pho"
+            "th": "ท่าเตียน & บางกอกใหญ่",
+            "en": "Tha Tien & Bangkok Yai"
           },
           "exif": {
             "camera": "Sony α6000",
@@ -249,30 +717,174 @@
           }
         },
         {
+          "id": "dsc05224",
+          "urls": {
+            "thumb": "photos/real/dsc05224-thumb.webp",
+            "display": "photos/real/dsc05224-display.webp",
+            "master": "photos/real/dsc05224-master.jpg"
+          },
+          "width": 2048,
+          "height": 1368,
+          "layout": "split-right",
+          "title": {
+            "th": "ยอดพระมณฑปและลานวัดโพธิ์",
+            "en": "Mondop spire & courtyard"
+          },
+          "storyNote": {
+            "th": "ลานกว้างกลางวัดโพธิ์ ต้นไม้ดัดทรงกลมเรียงตามระเบียงคดรอบด้าน",
+            "en": "Wide view across Wat Pho courtyard toward the central mondop spire."
+          },
+          "caption": {
+            "th": "ยอดพระมณฑปและลานวัดโพธิ์",
+            "en": "Mondop spire & courtyard"
+          },
+          "locationNote": {
+            "th": "ท่าเตียน & บางกอกใหญ่",
+            "en": "Tha Tien & Bangkok Yai"
+          },
+          "exif": {
+            "camera": "Sony α6000",
+            "lens": "E PZ 16-50mm F3.5-5.6 OSS",
+            "focalLength": "44mm",
+            "aperture": "f/5.6",
+            "shutter": "1/250s",
+            "iso": "ISO 100",
+            "dateTaken": "2026-10-11"
+          }
+        },
+        {
+          "id": "dsc05251",
+          "urls": {
+            "thumb": "photos/real/dsc05251-thumb.webp",
+            "display": "photos/real/dsc05251-display.webp",
+            "master": "photos/real/dsc05251-master.jpg"
+          },
+          "width": 2048,
+          "height": 1368,
+          "layout": "center-note",
+          "title": {
+            "th": "ซุ้มประตูลานระเบียงคด",
+            "en": "Courtyard archway"
+          },
+          "storyNote": {
+            "th": "มองลอดเสาระเบียงคดออกไปเห็นทวารบาลยืนอยู่ตรงซุ้มประตูทางเข้า",
+            "en": "Looking past the white pillars toward the stone gatekeepers."
+          },
+          "caption": {
+            "th": "ซุ้มประตูลานระเบียงคด",
+            "en": "Courtyard archway"
+          },
+          "locationNote": {
+            "th": "ท่าเตียน & บางกอกใหญ่",
+            "en": "Tha Tien & Bangkok Yai"
+          },
+          "exif": {
+            "camera": "Sony α6000",
+            "lens": "E PZ 16-50mm F3.5-5.6 OSS",
+            "focalLength": "42mm",
+            "aperture": "f/5.6",
+            "shutter": "1/160s",
+            "iso": "ISO 100",
+            "dateTaken": "2026-10-11"
+          }
+        },
+        {
+          "id": "dsc05254",
+          "urls": {
+            "thumb": "photos/real/dsc05254-thumb.webp",
+            "display": "photos/real/dsc05254-display.webp",
+            "master": "photos/real/dsc05254-master.jpg"
+          },
+          "width": 1368,
+          "height": 2048,
+          "layout": "full",
+          "title": {
+            "th": "หอระฆังลายกระเบื้องสี",
+            "en": "Mosaic bell tower"
+          },
+          "storyNote": {
+            "th": "ระฆังทองเหลืองแขวนอยู่กลางซุ้มยอดแหลมที่ประดับด้วยลายดอกไม้กระเบื้องเคลือบทั้งหลัง",
+            "en": "Bronze temple bell hanging inside a floral porcelain arch."
+          },
+          "caption": {
+            "th": "หอระฆังลายกระเบื้องสี",
+            "en": "Mosaic bell tower"
+          },
+          "locationNote": {
+            "th": "ท่าเตียน & บางกอกใหญ่",
+            "en": "Tha Tien & Bangkok Yai"
+          },
+          "exif": {
+            "camera": "Sony α6000",
+            "lens": "E PZ 16-50mm F3.5-5.6 OSS",
+            "focalLength": "50mm",
+            "aperture": "f/5.6",
+            "shutter": "1/160s",
+            "iso": "ISO 100",
+            "dateTaken": "2026-10-11"
+          }
+        },
+        {
+          "id": "dsc05268",
+          "urls": {
+            "thumb": "photos/real/dsc05268-thumb.webp",
+            "display": "photos/real/dsc05268-display.webp",
+            "master": "photos/real/dsc05268-master.jpg"
+          },
+          "width": 1368,
+          "height": 2048,
+          "layout": "split-left",
+          "title": {
+            "th": "ผู้คนหน้าท่าเตียนช่วงบ่าย",
+            "en": "Crowd waiting near Tha Tien pier"
+          },
+          "storyNote": {
+            "th": "เดินออกมาริมถนนแถวท่าเตียน เจองานกิจกรรมกับผู้คนเดินขวักไขว่ก่อนลงเรือ",
+            "en": "Lively street corner near the pier before boarding the cross-river ferry."
+          },
+          "caption": {
+            "th": "ผู้คนหน้าท่าเตียนช่วงบ่าย",
+            "en": "Crowd waiting near Tha Tien pier"
+          },
+          "locationNote": {
+            "th": "ท่าเตียน & บางกอกใหญ่",
+            "en": "Tha Tien & Bangkok Yai"
+          },
+          "exif": {
+            "camera": "Sony α6000",
+            "lens": "E PZ 16-50mm F3.5-5.6 OSS",
+            "focalLength": "32mm",
+            "aperture": "f/8",
+            "shutter": "1/160s",
+            "iso": "ISO 100",
+            "dateTaken": "2026-10-11"
+          }
+        },
+        {
           "id": "dsc05269",
           "urls": {
             "thumb": "photos/real/dsc05269-thumb.webp",
             "display": "photos/real/dsc05269-display.webp",
             "master": "photos/real/dsc05269-master.jpg"
           },
-          "width": 1603,
-          "height": 2400,
-          "layout": "split-left",
+          "width": 1369,
+          "height": 2048,
+          "layout": "split-right",
           "title": {
             "th": "เห็นพระปรางค์จากท่าเรือ",
-            "en": "First Sight from the Pier"
+            "en": "First sight from the pier"
           },
           "storyNote": {
-            "th": "ลงเรือข้ามฟากจากท่าเตียนมาถึงฝั่งธนฯ พอเดินขึ้นโป๊ะมาก็เห็นยอดพระปรางค์คู่กับเสาไฟท่าเรือพอดี",
-            "en": "Stepping off the ferry onto the Thonburi side, the spire rises right beside the old pier lamp."
+            "th": "พอข้ามมาขึ้นฝั่งธนฯ ก็เห็นยอดพระปรางค์วัดอรุณฯ ยืนคู่กับเสาไฟท่าเรือพอดี",
+            "en": "Stepping off the ferry, the central spire rises beside the old pier lamp."
           },
           "caption": {
-            "th": "ท่าเรือวัดอรุณฯ",
-            "en": "Wat Arun ferry pier."
+            "th": "เห็นพระปรางค์จากท่าเรือ",
+            "en": "First sight from the pier"
           },
           "locationNote": {
-            "th": "ท่าเรือวัดอรุณฯ",
-            "en": "Wat Arun Pier"
+            "th": "ท่าเตียน & บางกอกใหญ่",
+            "en": "Tha Tien & Bangkok Yai"
           },
           "exif": {
             "camera": "Sony α6000",
@@ -285,30 +897,426 @@
           }
         },
         {
+          "id": "dsc05277",
+          "urls": {
+            "thumb": "photos/real/dsc05277-thumb.webp",
+            "display": "photos/real/dsc05277-display.webp",
+            "master": "photos/real/dsc05277-master.jpg"
+          },
+          "width": 1368,
+          "height": 2048,
+          "layout": "center-note",
+          "title": {
+            "th": "ซุ้มทางเดินท่าเรือคุณแม่เผือก",
+            "en": "Ferry pier entrance walkway"
+          },
+          "storyNote": {
+            "th": "แถวคนต่อคิวเดินผ่านซุ้มหลังคาหน้าจั่วสีขาวท่ามกลางแสงย้อนด้านหลัง",
+            "en": "Travelers queuing beneath the white gabled pier entrance against bright afternoon light."
+          },
+          "caption": {
+            "th": "ซุ้มทางเดินท่าเรือคุณแม่เผือก",
+            "en": "Ferry pier entrance walkway"
+          },
+          "locationNote": {
+            "th": "ท่าเตียน & บางกอกใหญ่",
+            "en": "Tha Tien & Bangkok Yai"
+          },
+          "exif": {
+            "camera": "Sony α6000",
+            "lens": "E PZ 16-50mm F3.5-5.6 OSS",
+            "focalLength": "50mm",
+            "aperture": "f/8",
+            "shutter": "1/160s",
+            "iso": "ISO 500",
+            "dateTaken": "2026-10-11"
+          }
+        },
+        {
+          "id": "dsc05284",
+          "urls": {
+            "thumb": "photos/real/dsc05284-thumb.webp",
+            "display": "photos/real/dsc05284-display.webp",
+            "master": "photos/real/dsc05284-master.jpg"
+          },
+          "width": 2048,
+          "height": 1368,
+          "layout": "full",
+          "title": {
+            "th": "ยักษ์ทศกัณฐ์และสหัสเดชะ",
+            "en": "Giant yaksha guardians"
+          },
+          "storyNote": {
+            "th": "เดินมาถึงหน้าซุ้มประตูพระอุโบสถ มียักษ์วัดแจ้งสององค์ยืนเฝ้าประตูใหญ่ท่ามกลางนักท่องเที่ยว",
+            "en": "The towering guardian yakshas flanking the ordination hall archway."
+          },
+          "caption": {
+            "th": "ยักษ์ทศกัณฐ์และสหัสเดชะ",
+            "en": "Giant yaksha guardians"
+          },
+          "locationNote": {
+            "th": "ท่าเตียน & บางกอกใหญ่",
+            "en": "Tha Tien & Bangkok Yai"
+          },
+          "exif": {
+            "camera": "Sony α6000",
+            "lens": "E PZ 16-50mm F3.5-5.6 OSS",
+            "focalLength": "39mm",
+            "aperture": "f/8",
+            "shutter": "1/160s",
+            "iso": "ISO 400",
+            "dateTaken": "2026-10-11"
+          }
+        },
+        {
+          "id": "dsc05285",
+          "urls": {
+            "thumb": "photos/real/dsc05285-thumb.webp",
+            "display": "photos/real/dsc05285-display.webp",
+            "master": "photos/real/dsc05285-master.jpg"
+          },
+          "width": 2048,
+          "height": 1368,
+          "layout": "split-left",
+          "title": {
+            "th": "หน้าซุ้มพระอุโบสถอีกมุม",
+            "en": "Ordination hall gate"
+          },
+          "storyNote": {
+            "th": "ขยับมุมออกมาเก็บทั้งซุ้มยอดมงกุฎและต้นข่อยดัดทรงกลมสองข้าง",
+            "en": "Stepped slightly wider to include the trimmed trees beside the gate."
+          },
+          "caption": {
+            "th": "หน้าซุ้มพระอุโบสถอีกมุม",
+            "en": "Ordination hall gate"
+          },
+          "locationNote": {
+            "th": "ท่าเตียน & บางกอกใหญ่",
+            "en": "Tha Tien & Bangkok Yai"
+          },
+          "exif": {
+            "camera": "Sony α6000",
+            "lens": "E PZ 16-50mm F3.5-5.6 OSS",
+            "focalLength": "39mm",
+            "aperture": "f/8",
+            "shutter": "1/160s",
+            "iso": "ISO 320",
+            "dateTaken": "2026-10-11"
+          }
+        },
+        {
+          "id": "dsc05286",
+          "urls": {
+            "thumb": "photos/real/dsc05286-thumb.webp",
+            "display": "photos/real/dsc05286-display.webp",
+            "master": "photos/real/dsc05286-master.jpg"
+          },
+          "width": 1368,
+          "height": 2048,
+          "layout": "split-right",
+          "title": {
+            "th": "ตุ๊กตาหินทหารฝรั่งโบราณ",
+            "en": "Weathered stone figure"
+          },
+          "storyNote": {
+            "th": "รูปปั้นหินแกะสลักยืนทำท่าวันทยหัตถ์อยู่ใต้ร่มเงาไม้ริมทางเดิน",
+            "en": "Old stone figure saluting quietly beneath overhanging leaves."
+          },
+          "caption": {
+            "th": "ตุ๊กตาหินทหารฝรั่งโบราณ",
+            "en": "Weathered stone figure"
+          },
+          "locationNote": {
+            "th": "ท่าเตียน & บางกอกใหญ่",
+            "en": "Tha Tien & Bangkok Yai"
+          },
+          "exif": {
+            "camera": "Sony α6000",
+            "lens": "E PZ 16-50mm F3.5-5.6 OSS",
+            "focalLength": "37mm",
+            "aperture": "f/8",
+            "shutter": "1/160s",
+            "iso": "ISO 320",
+            "dateTaken": "2026-10-11"
+          }
+        },
+        {
+          "id": "dsc05287",
+          "urls": {
+            "thumb": "photos/real/dsc05287-thumb.webp",
+            "display": "photos/real/dsc05287-display.webp",
+            "master": "photos/real/dsc05287-master.jpg"
+          },
+          "width": 1368,
+          "height": 2048,
+          "layout": "center-note",
+          "title": {
+            "th": "พระปรางค์โผล่พ้นยอดไม้",
+            "en": "Prang rising above the foliage"
+          },
+          "storyNote": {
+            "th": "ชอบมุมที่พุ่มไม้เขียวเข้มบังฐานด้านล่าง เหลือแต่ยอดพระปรางค์พุ่งขึ้นฟ้า",
+            "en": "Dense green canopy hiding the base while the spires climb into the clouds."
+          },
+          "caption": {
+            "th": "พระปรางค์โผล่พ้นยอดไม้",
+            "en": "Prang rising above the foliage"
+          },
+          "locationNote": {
+            "th": "ท่าเตียน & บางกอกใหญ่",
+            "en": "Tha Tien & Bangkok Yai"
+          },
+          "exif": {
+            "camera": "Sony α6000",
+            "lens": "E PZ 16-50mm F3.5-5.6 OSS",
+            "focalLength": "49mm",
+            "aperture": "f/8",
+            "shutter": "1/160s",
+            "iso": "ISO 250",
+            "dateTaken": "2026-10-11"
+          }
+        },
+        {
+          "id": "dsc05288",
+          "urls": {
+            "thumb": "photos/real/dsc05288-thumb.webp",
+            "display": "photos/real/dsc05288-display.webp",
+            "master": "photos/real/dsc05288-master.jpg"
+          },
+          "width": 1368,
+          "height": 2048,
+          "layout": "full",
+          "title": {
+            "th": "ขยับระยะมุมกว้างจากใต้ต้นไม้",
+            "en": "Wider framing beneath the trees"
+          },
+          "storyNote": {
+            "th": "ลองปรับมุมรับแสงเมฆด้านบนให้เห็นองค์ปรางค์ทิศฝั่งซ้ายชัดขึ้น",
+            "en": "Slightly wider framing balancing the satellite spire on the left."
+          },
+          "caption": {
+            "th": "ขยับระยะมุมกว้างจากใต้ต้นไม้",
+            "en": "Wider framing beneath the trees"
+          },
+          "locationNote": {
+            "th": "ท่าเตียน & บางกอกใหญ่",
+            "en": "Tha Tien & Bangkok Yai"
+          },
+          "exif": {
+            "camera": "Sony α6000",
+            "lens": "E PZ 16-50mm F3.5-5.6 OSS",
+            "focalLength": "49mm",
+            "aperture": "f/8",
+            "shutter": "1/320s",
+            "iso": "ISO 320",
+            "dateTaken": "2026-10-11"
+          }
+        },
+        {
+          "id": "dsc05292",
+          "urls": {
+            "thumb": "photos/real/dsc05292-thumb.webp",
+            "display": "photos/real/dsc05292-display.webp",
+            "master": "photos/real/dsc05292-master.jpg"
+          },
+          "width": 1368,
+          "height": 2048,
+          "layout": "split-left",
+          "title": {
+            "th": "พระปรางค์องค์ใหญ่และปรางค์ทิศ",
+            "en": "Central & corner spires"
+          },
+          "storyNote": {
+            "th": "เดินพ้นแนวต้นไม้เข้ามาใกล้ฐานพระปรางค์มากขึ้น เห็นสัดส่วนความสูงชันชัดเต็มตา",
+            "en": "Clear of the trees, the full steep geometry of the spires comes into view."
+          },
+          "caption": {
+            "th": "พระปรางค์องค์ใหญ่และปรางค์ทิศ",
+            "en": "Central & corner spires"
+          },
+          "locationNote": {
+            "th": "ท่าเตียน & บางกอกใหญ่",
+            "en": "Tha Tien & Bangkok Yai"
+          },
+          "exif": {
+            "camera": "Sony α6000",
+            "lens": "E PZ 16-50mm F3.5-5.6 OSS",
+            "focalLength": "36mm",
+            "aperture": "f/8",
+            "shutter": "1/200s",
+            "iso": "ISO 320",
+            "dateTaken": "2026-10-11"
+          }
+        },
+        {
+          "id": "dsc05356",
+          "urls": {
+            "thumb": "photos/real/dsc05356-thumb.webp",
+            "display": "photos/real/dsc05356-display.webp",
+            "master": "photos/real/dsc05356-master.jpg"
+          },
+          "width": 1368,
+          "height": 2048,
+          "layout": "center-note",
+          "title": {
+            "th": "เงยหน้าจากเชิงบันไดชั้นล่าง",
+            "en": "Looking up from the lower terrace"
+          },
+          "storyNote": {
+            "th": "ยืนมองขึ้นไปจากลานชั้นแรก เห็นความละเอียดของงานประดับกระเบื้องถ้วยชามบนซุ้มจระนำ",
+            "en": "Standing at the lower terrace looking up at the porcelain-covered niches."
+          },
+          "caption": {
+            "th": "เงยหน้าจากเชิงบันไดชั้นล่าง",
+            "en": "Looking up from the lower terrace"
+          },
+          "locationNote": {
+            "th": "ท่าเตียน & บางกอกใหญ่",
+            "en": "Tha Tien & Bangkok Yai"
+          },
+          "exif": {
+            "camera": "Sony α6000",
+            "lens": "E PZ 16-50mm F3.5-5.6 OSS",
+            "focalLength": "24mm",
+            "aperture": "f/6.3",
+            "shutter": "1/250s",
+            "iso": "ISO 500",
+            "dateTaken": "2026-10-11"
+          }
+        },
+        {
+          "id": "dsc05362",
+          "urls": {
+            "thumb": "photos/real/dsc05362-thumb.webp",
+            "display": "photos/real/dsc05362-display.webp",
+            "master": "photos/real/dsc05362-master.jpg"
+          },
+          "width": 1369,
+          "height": 2048,
+          "layout": "full",
+          "title": {
+            "th": "บันไดชันและผู้คนบนพระปรางค์",
+            "en": "Steep steps & climbers"
+          },
+          "storyNote": {
+            "th": "นักท่องเที่ยวค่อยๆ ไต่บันไดชันขึ้นไปชมวิวรอบฐานพระปรางค์ทิศ",
+            "en": "Visitors carefully climbing the steep steps around the corner prang."
+          },
+          "caption": {
+            "th": "บันไดชันและผู้คนบนพระปรางค์",
+            "en": "Steep steps & climbers"
+          },
+          "locationNote": {
+            "th": "ท่าเตียน & บางกอกใหญ่",
+            "en": "Tha Tien & Bangkok Yai"
+          },
+          "exif": {
+            "camera": "Sony α6000",
+            "lens": "E PZ 16-50mm F3.5-5.6 OSS",
+            "focalLength": "47mm",
+            "aperture": "f/6.3",
+            "shutter": "1/250s",
+            "iso": "ISO 640",
+            "dateTaken": "2026-10-11"
+          }
+        },
+        {
+          "id": "dsc05364",
+          "urls": {
+            "thumb": "photos/real/dsc05364-thumb.webp",
+            "display": "photos/real/dsc05364-display.webp",
+            "master": "photos/real/dsc05364-master.jpg"
+          },
+          "width": 1368,
+          "height": 2048,
+          "layout": "split-left",
+          "title": {
+            "th": "กรอบใบไม้เหนือซุ้มพระปรางค์",
+            "en": "Leafy canopy framing the niche"
+          },
+          "storyNote": {
+            "th": "กิ่งใบไม้สีเขียวเข้มห้อยลงมาบังด้านบนพอดีเหมือนม่านธรรมชาติ",
+            "en": "Overhead leaves draping naturally across the top edge of the frame."
+          },
+          "caption": {
+            "th": "กรอบใบไม้เหนือซุ้มพระปรางค์",
+            "en": "Leafy canopy framing the niche"
+          },
+          "locationNote": {
+            "th": "ท่าเตียน & บางกอกใหญ่",
+            "en": "Tha Tien & Bangkok Yai"
+          },
+          "exif": {
+            "camera": "Sony α6000",
+            "lens": "E PZ 16-50mm F3.5-5.6 OSS",
+            "focalLength": "45mm",
+            "aperture": "f/5.6",
+            "shutter": "1/250s",
+            "iso": "ISO 640",
+            "dateTaken": "2026-10-11"
+          }
+        },
+        {
+          "id": "dsc05366",
+          "urls": {
+            "thumb": "photos/real/dsc05366-thumb.webp",
+            "display": "photos/real/dsc05366-display.webp",
+            "master": "photos/real/dsc05366-master.jpg"
+          },
+          "width": 1368,
+          "height": 2048,
+          "layout": "split-right",
+          "title": {
+            "th": "แสงนุ่มบนซุ้มจระนำ",
+            "en": "Soft light on the porcelain gable"
+          },
+          "storyNote": {
+            "th": "ขยับมุมอีกนิดเพื่อเก็บลายกระเบื้องสีฟ้าเขียวบนซุ้มด้านขวา",
+            "en": "Shifted angle to catch the cool ceramic patterns along the right gable."
+          },
+          "caption": {
+            "th": "แสงนุ่มบนซุ้มจระนำ",
+            "en": "Soft light on the porcelain gable"
+          },
+          "locationNote": {
+            "th": "ท่าเตียน & บางกอกใหญ่",
+            "en": "Tha Tien & Bangkok Yai"
+          },
+          "exif": {
+            "camera": "Sony α6000",
+            "lens": "E PZ 16-50mm F3.5-5.6 OSS",
+            "focalLength": "45mm",
+            "aperture": "f/5.6",
+            "shutter": "1/250s",
+            "iso": "ISO 640",
+            "dateTaken": "2026-10-11"
+          }
+        },
+        {
           "id": "dsc05374",
           "urls": {
             "thumb": "photos/real/dsc05374-thumb.webp",
             "display": "photos/real/dsc05374-display.webp",
             "master": "photos/real/dsc05374-master.jpg"
           },
-          "width": 2400,
-          "height": 1603,
-          "layout": "full",
+          "width": 2048,
+          "height": 1369,
+          "layout": "center-note",
           "title": {
             "th": "ลายปูนปั้นและกระเบื้องเคลือบใกล้ๆ",
-            "en": "Up Close on the Porcelain Carvings"
+            "en": "Porcelain carvings up close"
           },
           "storyNote": {
-            "th": "เดินขึ้นบันไดชันๆ บนพระปรางค์แล้วซูมเข้าไปดูใกล้ๆ เพิ่งสังเกตเห็นรายละเอียดรูปปั้นแบกฐานกับชิ้นกระเบื้องสีที่เรียงต่อกันละเอียดมาก กดเปิดรูปเต็มแล้วซูมเข้าไปดูลายกระเบื้องได้เลย",
-            "en": "Climbing the steep steps lets you see the hand-laid porcelain shards and guardian figures up close — click to zoom in on the texture."
+            "th": "เดินขึ้นไปซูมระยะ 50mm ดูรูปปั้นแบกฐานกับชิ้นกระเบื้องสีที่เรียงต่อกันละเอียดมาก กดซูมเต็ม 100% ดูได้เลย",
+            "en": "Zoomed in to 50mm on the guardian figures and hand-set ceramic shards — click to inspect full detail."
           },
           "caption": {
-            "th": "ฐานพระปรางค์วัดอรุณฯ",
-            "en": "Detail along the central prang."
+            "th": "ลายปูนปั้นและกระเบื้องเคลือบใกล้ๆ",
+            "en": "Porcelain carvings up close"
           },
           "locationNote": {
-            "th": "วัดอรุณฯ",
-            "en": "Wat Arun"
+            "th": "ท่าเตียน & บางกอกใหญ่",
+            "en": "Tha Tien & Bangkok Yai"
           },
           "exif": {
             "camera": "Sony α6000",
@@ -331,7 +1339,7 @@
       },
       "subtitle": {
         "th": "โครงเหล็กสถานีรถไฟเก่า ตรอกบ้านไม้ริมคลอง และรูปสีน้ำที่ยังไม่แห้งดี",
-        "en": "Iron arches at the old train station, wooden canal alleys, and fresh watercolor on the easel."
+        "en": "Iron station arches, wooden canal walkways, and fresh watercolors by the water."
       },
       "location": {
         "th": "หัวลำโพง & คลองบางหลวง, กรุงเทพฯ",
@@ -342,12 +1350,12 @@
       "motif": "human-portrait",
       "coverPhotoId": "dsc2670",
       "intro": {
-        "th": "สองวันปลายเดือนสิงหาคม เริ่มจากไปเดินดูบรรยากาศชานชาลาหัวลำโพงที่ยังคลาสสิกเหมือนเดิม แล้วอีกวันเลยนั่งเลยเข้าไปเดินเล่นในชุมชนริมน้ำคลองบางหลวง\n\nในนั้นเงียบและสโลว์กว่าฝั่งเมืองเยอะมาก เดินไปตามทางเดินไม้ข้างบ้านเก่าๆ กลิ่นสีน้ำกับเสียงเรือหางยาวแล่นผ่านเป็นระยะ",
-        "en": "Two late-August days: starting under the vaulted iron roof of Hua Lamphong station, then wandering into the wooden waterside lanes of Khlong Bang Luang.\n\nLife moves at a slower rhythm along the canal walkways — watercolor studios, creaking wooden porches, and longtail boats gliding past."
+        "th": "ปลายเดือนสิงหาคม เริ่มจากไปเดินดูบรรยากาศชานชาลาหัวลำโพง แล้วอีกวันเลยนั่งเลยเข้าไปเดินเล่นในชุมชนริมน้ำคลองบางหลวง\n\nในนั้นเงียบและสโลว์กว่าฝั่งเมืองเยอะมาก เดินไปตามทางเดินไม้ข้างบ้านเก่าๆ กลิ่นสีน้ำกับเสียงเรือหางยาวแล่นผ่านเป็นระยะ",
+        "en": "Late August days split between the vaulted iron roof of Hua Lamphong station and the wooden walkways of Khlong Bang Luang canal."
       },
       "outro": {
         "th": "ชอบมุมที่ศิลปินยังนั่งวาดรูปเงียบๆ ริมคลองแบบไม่ต้องสนใจใครที่สุด",
-        "en": "Watching the artist paint quietly by the canal with zero rush was my favorite part of the weekend."
+        "en": "Watching the artist paint quietly beside the canal was my favorite moment of the weekend."
       },
       "photos": [
         {
@@ -358,24 +1366,24 @@
             "master": "photos/real/dsc2670-master.jpg"
           },
           "beforeUrl": "photos/real/dsc2670-before.webp",
-          "width": 1603,
-          "height": 2400,
+          "width": 1369,
+          "height": 2048,
           "layout": "before-after",
           "title": {
             "th": "มุมวาดภาพสีน้ำริมคลอง",
-            "en": "Watercolor Studio by the Canal"
+            "en": "Watercolor studio by the canal"
           },
           "storyNote": {
-            "th": "คุณลุงกำลังก้มหน้าลงสีภาพเรือริมน้ำอยู่ใต้หลอดไฟกลมๆ ในบ้านไม้ที่แสงค่อนข้างน้อย ภาพนี้ลองดึงแสงในเงามืดกับความอุ่นของหลอดไฟขึ้นมาให้เห็นภาพวาดที่แขวนอยู่รอบๆ ชัดขึ้น",
-            "en": "An artist hunched over a small canal watercolor beneath bare bulbs. Lifting the indoor shadows brought back the warmth of the studio and the paintings hung around him."
+            "th": "คุณลุงกำลังก้มหน้าลงสีภาพเรือริมน้ำอยู่ใต้หลอดไฟกลมๆ ในบ้านไม้ที่แสงค่อนข้างน้อย ภาพนี้ลองดึงเงามืดขึ้นมาให้เห็นภาพวาดรอบๆ ชัดขึ้น",
+            "en": "An artist painting a canal scene beneath bare hanging bulbs. Lifting the shadows brought out the paintings covering the wire racks."
           },
           "caption": {
-            "th": "บ้านศิลปิน คลองบางหลวง",
-            "en": "Inside Baan Silapin, Khlong Bang Luang."
+            "th": "มุมวาดภาพสีน้ำริมคลอง",
+            "en": "Watercolor studio by the canal"
           },
           "locationNote": {
-            "th": "คลองบางหลวง",
-            "en": "Khlong Bang Luang"
+            "th": "หัวลำโพง & คลองบางหลวง",
+            "en": "Hua Lamphong & Khlong Bang Luang"
           },
           "exif": {
             "camera": "Sony α6000",
@@ -388,30 +1396,102 @@
           }
         },
         {
+          "id": "dsc2310",
+          "urls": {
+            "thumb": "photos/real/dsc2310-thumb.webp",
+            "display": "photos/real/dsc2310-display.webp",
+            "master": "photos/real/dsc2310-master.jpg"
+          },
+          "width": 2048,
+          "height": 1369,
+          "layout": "split-left",
+          "title": {
+            "th": "ชานชาลาสถานีกรุงเทพ",
+            "en": "Hua Lamphong platform"
+          },
+          "storyNote": {
+            "th": "เสาเหล็กโค้งและเก้าอี้ไม้กลางชานชาลา จังหวะที่คุณลุงลากกระเป๋าเดินผ่านหัวรถจักรสีเหลืองแดงพอดี",
+            "en": "Curved steel arches above the platform as a traveler wheels luggage past the diesel locomotive."
+          },
+          "caption": {
+            "th": "ชานชาลาสถานีกรุงเทพ",
+            "en": "Hua Lamphong platform"
+          },
+          "locationNote": {
+            "th": "หัวลำโพง & คลองบางหลวง",
+            "en": "Hua Lamphong & Khlong Bang Luang"
+          },
+          "exif": {
+            "camera": "Sony α6000",
+            "lens": "E PZ 16-50mm F3.5-5.6 OSS",
+            "focalLength": "25mm",
+            "aperture": "f/4",
+            "shutter": "1/60s",
+            "iso": "ISO 1600",
+            "dateTaken": "2026-08-28"
+          }
+        },
+        {
+          "id": "dsc2317",
+          "urls": {
+            "thumb": "photos/real/dsc2317-thumb.webp",
+            "display": "photos/real/dsc2317-display.webp",
+            "master": "photos/real/dsc2317-master.jpg"
+          },
+          "width": 2048,
+          "height": 1368,
+          "layout": "split-right",
+          "title": {
+            "th": "โถงกลางสถานีรถไฟหัวลำโพง",
+            "en": "Main hall at Hua Lamphong"
+          },
+          "storyNote": {
+            "th": "ผู้โดยสารเดินหิ้วกระเป๋าผ่านโถงสถานีเงียบๆ ใต้พระบรมฉายาลักษณ์และตารางเวลาเดินรถ",
+            "en": "Quiet afternoon inside the main concourse beneath the station clock and timetable boards."
+          },
+          "caption": {
+            "th": "โถงกลางสถานีรถไฟหัวลำโพง",
+            "en": "Main hall at Hua Lamphong"
+          },
+          "locationNote": {
+            "th": "หัวลำโพง & คลองบางหลวง",
+            "en": "Hua Lamphong & Khlong Bang Luang"
+          },
+          "exif": {
+            "camera": "Sony α6000",
+            "lens": "E PZ 16-50mm F3.5-5.6 OSS",
+            "focalLength": "23mm",
+            "aperture": "f/4",
+            "shutter": "1/60s",
+            "iso": "ISO 1600",
+            "dateTaken": "2026-08-28"
+          }
+        },
+        {
           "id": "dsc2318",
           "urls": {
             "thumb": "photos/real/dsc2318-thumb.webp",
             "display": "photos/real/dsc2318-display.webp",
             "master": "photos/real/dsc2318-master.jpg"
           },
-          "width": 2400,
-          "height": 1603,
-          "layout": "split-left",
+          "width": 2048,
+          "height": 1369,
+          "layout": "center-note",
           "title": {
             "th": "ป้ายกรุงเทพ กลางชานชาลา",
-            "en": "Bangkok Station Sign"
+            "en": "Bangkok station sign"
           },
           "storyNote": {
-            "th": "เดินเข้ามาในหัวลำโพงทีไรก็ต้องถ่ายมุมป้าย \"กรุงเทพ BANGKOK\" กับรั้วเหล็กสีทองตรงนี้ตลอด แสงจากกระจกโค้งปลายชานชาลาส่องเข้ามาพอดี",
-            "en": "Hard to walk into Hua Lamphong without taking one frame of the classic white Bangkok sign and arched stained glass behind the locomotives."
+            "th": "มุมประจำของหัวลำโพง ป้ายสีขาวตัวหนังสือกรุงเทพฯ เคียงรั้วเหล็กสีทองและกระจกสีปลายโถง",
+            "en": "The iconic white Bangkok platform sign framed by gold railings and stained-glass arches."
           },
           "caption": {
-            "th": "สถานีรถไฟกรุงเทพ (หัวลำโพง)",
-            "en": "Hua Lamphong main concourse."
+            "th": "ป้ายกรุงเทพ กลางชานชาลา",
+            "en": "Bangkok station sign"
           },
           "locationNote": {
-            "th": "หัวลำโพง",
-            "en": "Hua Lamphong"
+            "th": "หัวลำโพง & คลองบางหลวง",
+            "en": "Hua Lamphong & Khlong Bang Luang"
           },
           "exif": {
             "camera": "Sony α6000",
@@ -424,73 +1504,73 @@
           }
         },
         {
-          "id": "dsc2310",
+          "id": "dsc2510",
           "urls": {
-            "thumb": "photos/real/dsc2310-thumb.webp",
-            "display": "photos/real/dsc2310-display.webp",
-            "master": "photos/real/dsc2310-master.jpg"
+            "thumb": "photos/real/dsc2510-thumb.webp",
+            "display": "photos/real/dsc2510-display.webp",
+            "master": "photos/real/dsc2510-master.jpg"
           },
-          "width": 2400,
-          "height": 1603,
-          "layout": "split-right",
+          "width": 1368,
+          "height": 2048,
+          "layout": "full",
           "title": {
-            "th": "ชานชาลาก่อนรถออก",
-            "en": "Along the Platform"
+            "th": "ภาพเพนท์ช้างหลากสียามค่ำ",
+            "en": "Colorful elephant mural at night"
           },
           "storyNote": {
-            "th": "ชอบแนวเสาเหล็กโค้งกับเก้าอี้ไม้ตรงกลางชานชาลา วันนั้นคนไม่แน่นมาก เห็นคุณลุงลากกระเป๋าเดินผ่านหัวรถจักรสีเหลืองแดงพอดี",
-            "en": "Quiet afternoon platform with a traveler pulling luggage past the yellow-and-red locomotive."
+            "th": "เดินออกมาแถวสี่พระยา/เจริญกรุงตอนค่ำ เจอกำแพงเพนท์รูปช้างสีสันสดใสข้างต้นไม้ริมทาง",
+            "en": "Stopped at dusk beside a vivid painted elephant mural tucked behind a street tree."
           },
           "caption": {
-            "th": "ชานชาลาสถานีกรุงเทพ",
-            "en": "Platform tracks at Hua Lamphong."
+            "th": "ภาพเพนท์ช้างหลากสียามค่ำ",
+            "en": "Colorful elephant mural at night"
           },
           "locationNote": {
-            "th": "หัวลำโพง",
-            "en": "Hua Lamphong"
+            "th": "หัวลำโพง & คลองบางหลวง",
+            "en": "Hua Lamphong & Khlong Bang Luang"
           },
           "exif": {
             "camera": "Sony α6000",
             "lens": "E PZ 16-50mm F3.5-5.6 OSS",
-            "focalLength": "25mm",
-            "aperture": "f/4",
+            "focalLength": "50mm",
+            "aperture": "f/5.6",
             "shutter": "1/60s",
-            "iso": "ISO 1600",
+            "iso": "ISO 3200",
             "dateTaken": "2026-08-28"
           }
         },
         {
-          "id": "dsc2676",
+          "id": "dsc2614",
           "urls": {
-            "thumb": "photos/real/dsc2676-thumb.webp",
-            "display": "photos/real/dsc2676-display.webp",
-            "master": "photos/real/dsc2676-master.jpg"
+            "thumb": "photos/real/dsc2614-thumb.webp",
+            "display": "photos/real/dsc2614-display.webp",
+            "master": "photos/real/dsc2614-master.jpg"
           },
-          "width": 1603,
-          "height": 2400,
+          "width": 2048,
+          "height": 1368,
           "layout": "split-left",
           "title": {
-            "th": "เรือหางยาวหน้าบ้านไม้",
-            "en": "Longtail Passing the Wooden Porch"
+            "th": "ภาพวาดเรือยาวบนกำแพงปูน",
+            "en": "Longboat mural on white wall"
           },
           "storyNote": {
-            "th": "นั่งห้อยขาอยู่ตรงชานเรือนไม้ สักพักก็มีเรือหางยาวนักท่องเที่ยวแล่นผ่านหน้าบ้าน ตัดกับผิวน้ำสีเขียวเข้มในคลอง",
-            "en": "Sitting by the wooden walkway as a bright tour boat cruised past the canal houses."
+            "th": "ก่อนเดินเข้าซอยคลองบางหลวง เจอกำแพงขาววาดรูปขบวนเรือยาวโบราณยาวตลอดแนว",
+            "en": "A hand-painted longboat procession stretching across a whitewashed alley wall."
           },
           "caption": {
-            "th": "คลองบางหลวง ช่วงเก้าโมง",
-            "en": "Morning boat traffic on Khlong Bang Luang."
+            "th": "ภาพวาดเรือยาวบนกำแพงปูน",
+            "en": "Longboat mural on white wall"
           },
           "locationNote": {
-            "th": "คลองบางหลวง",
-            "en": "Khlong Bang Luang"
+            "th": "หัวลำโพง & คลองบางหลวง",
+            "en": "Hua Lamphong & Khlong Bang Luang"
           },
           "exif": {
             "camera": "Sony α6000",
             "lens": "E PZ 16-50mm F3.5-5.6 OSS",
-            "focalLength": "36mm",
-            "aperture": "f/5.6",
-            "shutter": "1/350s",
+            "focalLength": "16mm",
+            "aperture": "f/4.5",
+            "shutter": "1/750s",
             "iso": "ISO 100",
             "dateTaken": "2026-08-30"
           }
@@ -502,24 +1582,24 @@
             "display": "photos/real/dsc2653-display.webp",
             "master": "photos/real/dsc2653-master.jpg"
           },
-          "width": 1603,
-          "height": 2400,
+          "width": 1369,
+          "height": 2048,
           "layout": "split-right",
           "title": {
             "th": "จักรยานในซอยปูนแคบ",
-            "en": "Bicycles in the Narrow Alley"
+            "en": "Bicycles in the narrow alley"
           },
           "storyNote": {
-            "th": "ทางเดินเข้าชุมชนเป็นซอยเล็กๆ รถยนต์เข้าไม่ได้ เลยเห็นแต่จักรยานจอดเรียงอยู่หน้าบ้านไม้กับกระถางต้นไม้",
-            "en": "Too narrow for cars — just bicycles parked beside potted plants along the wooden shophouses."
+            "th": "ทางเดินเข้าชุมชนเล็กมาก รถยนต์เข้าไม่ได้ มีแต่จักรยานจอดข้างบ้านไม้กับกระถางต้นไม้",
+            "en": "Too narrow for cars — just bicycles resting outside wooden homes and potted greenery."
           },
           "caption": {
-            "th": "ทางเดินชุมชนริมคลองบางหลวง",
-            "en": "Walkway through the canal neighborhood."
+            "th": "จักรยานในซอยปูนแคบ",
+            "en": "Bicycles in the narrow alley"
           },
           "locationNote": {
-            "th": "ภาษีเจริญ",
-            "en": "Phasi Charoen"
+            "th": "หัวลำโพง & คลองบางหลวง",
+            "en": "Hua Lamphong & Khlong Bang Luang"
           },
           "exif": {
             "camera": "Sony α6000",
@@ -532,30 +1612,210 @@
           }
         },
         {
+          "id": "dsc2675",
+          "urls": {
+            "thumb": "photos/real/dsc2675-thumb.webp",
+            "display": "photos/real/dsc2675-display.webp",
+            "master": "photos/real/dsc2675-master.jpg"
+          },
+          "width": 1369,
+          "height": 2048,
+          "layout": "full",
+          "title": {
+            "th": "บ้านไม้สังกะสีริมคลองบางหลวง",
+            "en": "Timber house along the canal"
+          },
+          "storyNote": {
+            "th": "ระเบียงไม้เก่ามีคนยืนรับลมมองสายน้ำ หน้าต่างสังกะสีและกระถางต้นไม้เรียงริมน้ำ",
+            "en": "Tin shutters, potted plants, and neighbors standing out on a wooden porch above the canal."
+          },
+          "caption": {
+            "th": "บ้านไม้สังกะสีริมคลองบางหลวง",
+            "en": "Timber house along the canal"
+          },
+          "locationNote": {
+            "th": "หัวลำโพง & คลองบางหลวง",
+            "en": "Hua Lamphong & Khlong Bang Luang"
+          },
+          "exif": {
+            "camera": "Sony α6000",
+            "lens": "E PZ 16-50mm F3.5-5.6 OSS",
+            "focalLength": "36mm",
+            "aperture": "f/5.6",
+            "shutter": "1/350s",
+            "iso": "ISO 100",
+            "dateTaken": "2026-08-30"
+          }
+        },
+        {
+          "id": "dsc2676",
+          "urls": {
+            "thumb": "photos/real/dsc2676-thumb.webp",
+            "display": "photos/real/dsc2676-display.webp",
+            "master": "photos/real/dsc2676-master.jpg"
+          },
+          "width": 1369,
+          "height": 2048,
+          "layout": "split-left",
+          "title": {
+            "th": "เรือหางยาวหน้าบ้านไม้",
+            "en": "Longtail passing the wooden porch"
+          },
+          "storyNote": {
+            "th": "นั่งห้อยขาอยู่ตรงชานเรือนไม้ สักพักก็มีเรือหางยาวแล่นผ่านหน้าบ้านพอดี",
+            "en": "A bright longtail tour boat gliding right past the open wooden terrace."
+          },
+          "caption": {
+            "th": "เรือหางยาวหน้าบ้านไม้",
+            "en": "Longtail passing the wooden porch"
+          },
+          "locationNote": {
+            "th": "หัวลำโพง & คลองบางหลวง",
+            "en": "Hua Lamphong & Khlong Bang Luang"
+          },
+          "exif": {
+            "camera": "Sony α6000",
+            "lens": "E PZ 16-50mm F3.5-5.6 OSS",
+            "focalLength": "36mm",
+            "aperture": "f/5.6",
+            "shutter": "1/350s",
+            "iso": "ISO 100",
+            "dateTaken": "2026-08-30"
+          }
+        },
+        {
+          "id": "dsc2677",
+          "urls": {
+            "thumb": "photos/real/dsc2677-thumb.webp",
+            "display": "photos/real/dsc2677-display.webp",
+            "master": "photos/real/dsc2677-master.jpg"
+          },
+          "width": 1368,
+          "height": 2048,
+          "layout": "split-right",
+          "title": {
+            "th": "เรือแล่นผ่านใต้ชายคาสังกะสี",
+            "en": "Passing boat beneath tin eaves"
+          },
+          "storyNote": {
+            "th": "อีกลำตามมาติดๆ เสียงเครื่องเรือดังก้องไปตามบ้านไม้สองฝั่งคลอง",
+            "en": "Another boat passing beneath the corrugated eaves of the opposite bank."
+          },
+          "caption": {
+            "th": "เรือแล่นผ่านใต้ชายคาสังกะสี",
+            "en": "Passing boat beneath tin eaves"
+          },
+          "locationNote": {
+            "th": "หัวลำโพง & คลองบางหลวง",
+            "en": "Hua Lamphong & Khlong Bang Luang"
+          },
+          "exif": {
+            "camera": "Sony α6000",
+            "lens": "E PZ 16-50mm F3.5-5.6 OSS",
+            "focalLength": "36mm",
+            "aperture": "f/5.6",
+            "shutter": "1/350s",
+            "iso": "ISO 100",
+            "dateTaken": "2026-08-30"
+          }
+        },
+        {
+          "id": "dsc2678",
+          "urls": {
+            "thumb": "photos/real/dsc2678-thumb.webp",
+            "display": "photos/real/dsc2678-display.webp",
+            "master": "photos/real/dsc2678-master.jpg"
+          },
+          "width": 1368,
+          "height": 2048,
+          "layout": "center-note",
+          "title": {
+            "th": "นกพิราบบนแผ่นไม้กระดานท่าน้ำ",
+            "en": "Pigeon on the wooden dock"
+          },
+          "storyNote": {
+            "th": "นกพิราบเดินต้วมเตี้ยมอยู่บนสะพานไม้ริมน้ำข้างยางรถยนต์กันกระแทก",
+            "en": "A solitary pigeon pacing along weathered dock planks beside an old bumper tire."
+          },
+          "caption": {
+            "th": "นกพิราบบนแผ่นไม้กระดานท่าน้ำ",
+            "en": "Pigeon on the wooden dock"
+          },
+          "locationNote": {
+            "th": "หัวลำโพง & คลองบางหลวง",
+            "en": "Hua Lamphong & Khlong Bang Luang"
+          },
+          "exif": {
+            "camera": "Sony α6000",
+            "lens": "E PZ 16-50mm F3.5-5.6 OSS",
+            "focalLength": "46mm",
+            "aperture": "f/5.6",
+            "shutter": "1/90s",
+            "iso": "ISO 125",
+            "dateTaken": "2026-08-30"
+          }
+        },
+        {
+          "id": "dsc2679",
+          "urls": {
+            "thumb": "photos/real/dsc2679-thumb.webp",
+            "display": "photos/real/dsc2679-display.webp",
+            "master": "photos/real/dsc2679-master.jpg"
+          },
+          "width": 1368,
+          "height": 2048,
+          "layout": "full",
+          "title": {
+            "th": "มุมคลองจากสะพานไม้",
+            "en": "Looking down the canal"
+          },
+          "storyNote": {
+            "th": "มองย้อนไปตามแนวบ้านไม้ริมคลองที่มีคาเฟ่เล็กๆ ยื่นออกไปเหนือน้ำ",
+            "en": "Quiet stretch of canal houses and wooden riverside cafes."
+          },
+          "caption": {
+            "th": "มุมคลองจากสะพานไม้",
+            "en": "Looking down the canal"
+          },
+          "locationNote": {
+            "th": "หัวลำโพง & คลองบางหลวง",
+            "en": "Hua Lamphong & Khlong Bang Luang"
+          },
+          "exif": {
+            "camera": "Sony α6000",
+            "lens": "E PZ 16-50mm F3.5-5.6 OSS",
+            "focalLength": "50mm",
+            "aperture": "f/5.6",
+            "shutter": "1/200s",
+            "iso": "ISO 100",
+            "dateTaken": "2026-08-30"
+          }
+        },
+        {
           "id": "dsc2682",
           "urls": {
             "thumb": "photos/real/dsc2682-thumb.webp",
             "display": "photos/real/dsc2682-display.webp",
             "master": "photos/real/dsc2682-master.jpg"
           },
-          "width": 1603,
-          "height": 2400,
-          "layout": "center-note",
+          "width": 1369,
+          "height": 2048,
+          "layout": "split-left",
           "title": {
             "th": "ร้านของทำมือและไฟสีส้ม",
-            "en": "Craft Shelves Under Warm Bulbs"
+            "en": "Craft shelves under warm bulbs"
           },
           "storyNote": {
-            "th": "แวะเดินดูร้านขายของจุกจิกงานทำมือข้างใน ไฟสีส้มจากโคมกลมๆ ทำให้บรรยากาศดูอบอุ่นเหมือนบ้านเก่าสมัยเด็ก",
+            "th": "แวะเดินดูร้านขายของจุกจิกงานทำมือข้างใน ไฟสีส้มจากโคมกลมๆ ทำให้บรรยากาศดูอบอุ่นมาก",
             "en": "Browsing handmade trinkets inside the wooden shop lit by warm hanging globes."
           },
           "caption": {
-            "th": "ภายในบ้านศิลปิน",
-            "en": "Inside the canal craft shop."
+            "th": "ร้านของทำมือและไฟสีส้ม",
+            "en": "Craft shelves under warm bulbs"
           },
           "locationNote": {
-            "th": "คลองบางหลวง",
-            "en": "Khlong Bang Luang"
+            "th": "หัวลำโพง & คลองบางหลวง",
+            "en": "Hua Lamphong & Khlong Bang Luang"
           },
           "exif": {
             "camera": "Sony α6000",
@@ -566,6 +1826,42 @@
             "iso": "ISO 800",
             "dateTaken": "2026-08-30"
           }
+        },
+        {
+          "id": "dsc2688",
+          "urls": {
+            "thumb": "photos/real/dsc2688-thumb.webp",
+            "display": "photos/real/dsc2688-display.webp",
+            "master": "photos/real/dsc2688-master.jpg"
+          },
+          "width": 1368,
+          "height": 2048,
+          "layout": "split-right",
+          "title": {
+            "th": "ตู้ลูกปัดหลากสีในบ้านศิลปิน",
+            "en": "Bead trays inside the studio"
+          },
+          "storyNote": {
+            "th": "ถาดลูกปัดสีต่างๆ เรียงเต็มโต๊ะไม้ให้คนมานั่งร้อยกำไลเล่นพลางดูเรือผ่าน",
+            "en": "Rows of colorful bead trays waiting for visitors making bracelets by the water."
+          },
+          "caption": {
+            "th": "ตู้ลูกปัดหลากสีในบ้านศิลปิน",
+            "en": "Bead trays inside the studio"
+          },
+          "locationNote": {
+            "th": "หัวลำโพง & คลองบางหลวง",
+            "en": "Hua Lamphong & Khlong Bang Luang"
+          },
+          "exif": {
+            "camera": "Sony α6000",
+            "lens": "E PZ 16-50mm F3.5-5.6 OSS",
+            "focalLength": "29mm",
+            "aperture": "f/4.5",
+            "shutter": "1/60s",
+            "iso": "ISO 500",
+            "dateTaken": "2026-08-30"
+          }
         }
       ]
     },
@@ -573,12 +1869,12 @@
       "id": "story-bangkok-night",
       "slug": "bangkok-after-dark",
       "title": {
-        "th": "ไฟค่ำกลางเมือง และรถตุ๊กตุ๊กหน้ากำแพงวัดพระแก้ว",
-        "en": "City Lights & a Tuk-Tuk Past the Palace Wall"
+        "th": "ไฟค่ำกลางเมือง และวัดโพธิ์ยามเย็น",
+        "en": "City Lights & Quiet Temple Evenings"
       },
       "subtitle": {
-        "th": "ป้ายไฟสยาม สกายวอล์กโล่งๆ และชัตเตอร์ช้าตรงถนนหน้าวัดพระแก้ว",
-        "en": "Neon storefronts at Siam, empty midnight walkways, and a blurred tuk-tuk along the white palace wall."
+        "th": "สยาม สกายวอล์ก ตุ๊กตุ๊กหน้ากำแพงวัดพระแก้ว และจิตรกรรมฝาผนังพระนอน",
+        "en": "Siam neon, empty skywalks, a blurred tuk-tuk past the palace wall, and Wat Pho murals."
       },
       "location": {
         "th": "สยาม & เกาะรัตนโกสินทร์, กรุงเทพฯ",
@@ -589,12 +1885,12 @@
       "motif": "bangkok-street",
       "coverPhotoId": "dsc4356",
       "intro": {
-        "th": "รวมภาพช่วงเย็นถึงค่ำที่ออกไปเดินเรื่อยเปื่อยตั้งแต่แถวสยาม สกายวอล์ก ไปจนถึงรอบเกาะรัตนโกสินทร์\n\nตอนกลางคืนเมืองดูนิ่งขึ้นเยอะ เหลือแต่แสงไฟนีออนกับรถตุ๊กตุ๊กที่ยังวิ่งผ่านกำแพงขาววัดพระแก้วอยู่เรื่อยๆ",
-        "en": "Evenings wandering from Siam Square's bright storefronts and elevated walkways over to the quiet white walls around the Grand Palace.\n\nAt night, the city drops its daytime rush and leaves only neon glow and passing tuk-tuk lights."
+        "th": "รวมภาพช่วงเดินเล่นแถวสยาม สกายวอล์ก แล้วไปต่อแถวเกาะรัตนโกสินทร์ตอนเย็นจนค่ำ\n\nมีทั้งแสงไฟนีออนกลางเมือง สกายวอล์กโล่งๆ ไปจนถึงความสงบในวิหารพระนอนและชัตเตอร์ช้าตรงหน้ากำแพงขาววัดพระแก้ว",
+        "en": "Evening walks stretching from Siam Square and empty midnight skywalks to the calm murals of Wat Pho and the white Grand Palace wall."
       },
       "outro": {
-        "th": "ถ่ายกลางคืนด้วยเลนส์คิตอาจจะต้องกลั้นหายใจตอนกดชัตเตอร์หน่อย แต่ก็สนุกดีตอนได้ลุ้นว่าภาพจะสั่นไหม",
-        "en": "Holding my breath for 1/30s handheld shots with a kit lens always makes night walks a little game of patience."
+        "th": "ถ่ายกลางคืนด้วยเลนส์คิตอาจจะต้องกลั้นหายใจตอนกดชัตเตอร์หน่อย แต่ก็สนุกดีตอนได้ลุ้น",
+        "en": "Holding still for 1/30s handheld shots with a kit lens always turns night walks into a quiet test of patience."
       },
       "photos": [
         {
@@ -605,24 +1901,24 @@
             "master": "photos/real/dsc4356-master.jpg"
           },
           "beforeUrl": "photos/real/dsc4356-before.webp",
-          "width": 2400,
-          "height": 1603,
+          "width": 2048,
+          "height": 1369,
           "layout": "before-after",
           "title": {
             "th": "ตุ๊กตุ๊กไฟนีออนหน้ากำแพงขาว",
-            "en": "Tuk-Tuk Streak by the White Wall"
+            "en": "Tuk-tuk streak by the palace wall"
           },
           "storyNote": {
-            "th": "ยืนรอจังหวะรถผ่านหน้ากำแพงวัดพระแก้วอยู่พักหนึ่ง พอเห็นรถตุ๊กตุ๊กเปิดไฟสีม่วงฟ้าวิ่งมาพอดีเลยกดที่สปีด 1/30 วินาที ภาพนี้ลองเทียบไฟล์ก่อน–หลังเกลี่ยสีท้องฟ้ายามค่ำดูได้",
-            "en": "Waited by the roadside until a purple-lit tuk-tuk zipped past the illuminated Grand Palace wall at 1/30s — slide to see the raw baseline vs the graded night blue."
+            "th": "ยืนรอจังหวะรถผ่านหน้ากำแพงวัดพระแก้วอยู่พักหนึ่ง พอเห็นรถตุ๊กตุ๊กเปิดไฟสีม่วงฟ้าวิ่งมาพอดีเลยกดที่สปีด 1/30 วินาที ลองเทียบไฟล์ก่อน–หลังเกลี่ยสีดูได้",
+            "en": "Waited by the roadside until a purple-lit tuk-tuk sped past the white palace wall at 1/30s — slide to compare raw vs graded night blue."
           },
           "caption": {
-            "th": "ถนนหน้าพระลาน ยามค่ำ",
-            "en": "Outside the Grand Palace wall after dark."
+            "th": "ตุ๊กตุ๊กไฟนีออนหน้ากำแพงขาว",
+            "en": "Tuk-tuk streak by the palace wall"
           },
           "locationNote": {
-            "th": "วัดพระแก้ว",
-            "en": "Grand Palace"
+            "th": "สยาม & เกาะรัตนโกสินทร์",
+            "en": "Siam & Rattanakosin"
           },
           "exif": {
             "camera": "Sony α6000",
@@ -635,75 +1931,39 @@
           }
         },
         {
-          "id": "dsc4259",
+          "id": "dsc2974",
           "urls": {
-            "thumb": "photos/real/dsc4259-thumb.webp",
-            "display": "photos/real/dsc4259-display.webp",
-            "master": "photos/real/dsc4259-master.jpg"
+            "thumb": "photos/real/dsc2974-thumb.webp",
+            "display": "photos/real/dsc2974-display.webp",
+            "master": "photos/real/dsc2974-master.jpg"
           },
-          "width": 1603,
-          "height": 2400,
+          "width": 1369,
+          "height": 2048,
           "layout": "split-left",
           "title": {
-            "th": "ริบบิ้นผ้ากับฟ้าทไวไลท์",
-            "en": "Hanging Ribbons at Blue Hour"
+            "th": "ตุ๊กตาโคมไฟริมหน้าต่างชั้นสอง",
+            "en": "Lantern figurine at the window"
           },
           "storyNote": {
-            "th": "เงยหน้าขึ้นไปเจอริบบิ้นสีส้มม่วงที่ห้อยเรียงข้ามซอยพอดีตอนฟ้ากำลังเป็นสีน้ำเงินเข้ม ช่วงทไวไลท์แค่สิบนาทีแบบนี้สีสวยที่สุดแล้ว",
-            "en": "Looked up to find rows of colorful ribbons swaying across the lane just as the sky turned deep twilight blue."
+            "th": "เดินเงยหน้ามองตึกแถวเจอตุ๊กตาถือโคมญี่ปุ่นตั้งอยู่บนขอบหน้าต่างชั้นสองพอดี",
+            "en": "Spotted a small lantern-bearing figurine perched inside a second-floor shophouse window."
           },
           "caption": {
-            "th": "ซอยฝั่งพระนคร ช่วงพลบค่ำ",
-            "en": "Old-town lane at blue hour."
+            "th": "ตุ๊กตาโคมไฟริมหน้าต่างชั้นสอง",
+            "en": "Lantern figurine at the window"
           },
           "locationNote": {
-            "th": "พระนคร",
-            "en": "Phra Nakhon"
+            "th": "สยาม & เกาะรัตนโกสินทร์",
+            "en": "Siam & Rattanakosin"
           },
           "exif": {
             "camera": "Sony α6000",
             "lens": "E PZ 16-50mm F3.5-5.6 OSS",
-            "focalLength": "21mm",
-            "aperture": "f/4",
-            "shutter": "1/60s",
-            "iso": "ISO 200",
-            "dateTaken": "2026-09-19"
-          }
-        },
-        {
-          "id": "dsc3180",
-          "urls": {
-            "thumb": "photos/real/dsc3180-thumb.webp",
-            "display": "photos/real/dsc3180-display.webp",
-            "master": "photos/real/dsc3180-master.jpg"
-          },
-          "width": 1603,
-          "height": 2400,
-          "layout": "split-right",
-          "title": {
-            "th": "สกายวอล์กตอนไม่มีคน",
-            "en": "Empty Skywalk"
-          },
-          "storyNote": {
-            "th": "เดินขึ้นสกายวอล์กตอนดึกแล้วทั้งทางเดินโล่งหมดเลย เส้นไฟหลอดยาวตรงกลางดึงสายตาเข้าไปสุดทางดีมาก",
-            "en": "An empty elevated walkway late at night, stripped down to repeating metal ribs and fluorescent lines."
-          },
-          "caption": {
-            "th": "ทางเดินเชื่อมสถานีรถไฟฟ้า",
-            "en": "Elevated BTS skywalk."
-          },
-          "locationNote": {
-            "th": "กรุงเทพฯ",
-            "en": "Bangkok"
-          },
-          "exif": {
-            "camera": "Sony α6000",
-            "lens": "E PZ 16-50mm F3.5-5.6 OSS",
-            "focalLength": "26mm",
+            "focalLength": "28mm",
             "aperture": "f/4.5",
             "shutter": "1/60s",
-            "iso": "ISO 1600",
-            "dateTaken": "2026-09-12"
+            "iso": "ISO 800",
+            "dateTaken": "2026-09-04"
           }
         },
         {
@@ -713,24 +1973,24 @@
             "display": "photos/real/dsc2978-display.webp",
             "master": "photos/real/dsc2978-master.jpg"
           },
-          "width": 1603,
-          "height": 2400,
-          "layout": "split-left",
+          "width": 1369,
+          "height": 2048,
+          "layout": "split-right",
           "title": {
-            "th": "แสงสีตึกสยาม",
-            "en": "Siam Neon Boxes"
+            "th": "แสงสีตึกสยามยามค่ำ",
+            "en": "Siam neon boxes at night"
           },
           "storyNote": {
-            "th": "ป้ายไฟสีน้ำเงินกับสีแดงเรียงซ้อนกันเป็นกล่องๆ ตัดกับเงาต้นไม้ข้างหน้า ดูวุ่นวายแบบมีสีสัน",
-            "en": "Stacked glowing storefront boxes in red and electric blue peeking behind dark street trees."
+            "th": "ป้ายไฟสีน้ำเงินกับสีแดงเรียงซ้อนกันเป็นกล่องๆ ตัดกับเงาต้นไม้ข้างหน้า",
+            "en": "Stacked glowing storefront boxes in red and electric blue behind dark street trees."
           },
           "caption": {
-            "th": "สยามสแควร์ ยามค่ำ",
-            "en": "Siam Square at night."
+            "th": "แสงสีตึกสยามยามค่ำ",
+            "en": "Siam neon boxes at night"
           },
           "locationNote": {
-            "th": "สยาม",
-            "en": "Siam"
+            "th": "สยาม & เกาะรัตนโกสินทร์",
+            "en": "Siam & Rattanakosin"
           },
           "exif": {
             "camera": "Sony α6000",
@@ -743,30 +2003,498 @@
           }
         },
         {
+          "id": "dsc2998",
+          "urls": {
+            "thumb": "photos/real/dsc2998-thumb.webp",
+            "display": "photos/real/dsc2998-display.webp",
+            "master": "photos/real/dsc2998-master.jpg"
+          },
+          "width": 1368,
+          "height": 2048,
+          "layout": "center-note",
+          "title": {
+            "th": "ตู้กระจกร้านรองเท้ายามเย็น",
+            "en": "Sneaker display window at dusk"
+          },
+          "storyNote": {
+            "th": "เงาสะท้อนฟ้าเย็นบนกระจกร้านรองเท้าสว่างๆ ตัดเส้นตารางกรอบหน้าต่างชัดเจน",
+            "en": "Crisp window grid displaying rows of sneakers glowing against twilight glass."
+          },
+          "caption": {
+            "th": "ตู้กระจกร้านรองเท้ายามเย็น",
+            "en": "Sneaker display window at dusk"
+          },
+          "locationNote": {
+            "th": "สยาม & เกาะรัตนโกสินทร์",
+            "en": "Siam & Rattanakosin"
+          },
+          "exif": {
+            "camera": "Sony α6000",
+            "lens": "E PZ 16-50mm F3.5-5.6 OSS",
+            "focalLength": "27mm",
+            "aperture": "f/4.5",
+            "shutter": "1/90s",
+            "iso": "ISO 100",
+            "dateTaken": "2026-09-04"
+          }
+        },
+        {
+          "id": "dsc3003",
+          "urls": {
+            "thumb": "photos/real/dsc3003-thumb.webp",
+            "display": "photos/real/dsc3003-display.webp",
+            "master": "photos/real/dsc3003-master.jpg"
+          },
+          "width": 1368,
+          "height": 2048,
+          "layout": "full",
+          "title": {
+            "th": "กังหันลมและประติมากรรมหน้าห้าง",
+            "en": "Pinwheel sculpture at the plaza"
+          },
+          "storyNote": {
+            "th": "สีส้มอบอุ่นของไฟห้างส่องกระทบหุ่นเด็กผู้หญิงกับดอกไม้และกังหันลมขนาดใหญ่",
+            "en": "Warm plaza lights hitting a playful sculpture of pinwheels and oversized blooms."
+          },
+          "caption": {
+            "th": "กังหันลมและประติมากรรมหน้าห้าง",
+            "en": "Pinwheel sculpture at the plaza"
+          },
+          "locationNote": {
+            "th": "สยาม & เกาะรัตนโกสินทร์",
+            "en": "Siam & Rattanakosin"
+          },
+          "exif": {
+            "camera": "Sony α6000",
+            "lens": "E PZ 16-50mm F3.5-5.6 OSS",
+            "focalLength": "42mm",
+            "aperture": "f/5.6",
+            "shutter": "1/90s",
+            "iso": "ISO 2000",
+            "dateTaken": "2026-09-04"
+          }
+        },
+        {
+          "id": "dsc3166",
+          "urls": {
+            "thumb": "photos/real/dsc3166-thumb.webp",
+            "display": "photos/real/dsc3166-display.webp",
+            "master": "photos/real/dsc3166-master.jpg"
+          },
+          "width": 1368,
+          "height": 2048,
+          "layout": "split-left",
+          "title": {
+            "th": "ในตู้รถไฟฟ้าช่วงคนซา",
+            "en": "Quiet metro car interior"
+          },
+          "storyNote": {
+            "th": "เบาะนั่งว่างยาวตลอดแนวตอนค่ำ มีแค่แสงไฟสีขาวนวลกับเสียงรถวิ่งบนราง",
+            "en": "Empty seats down the carriage late in the evening — quiet hum of the rails."
+          },
+          "caption": {
+            "th": "ในตู้รถไฟฟ้าช่วงคนซา",
+            "en": "Quiet metro car interior"
+          },
+          "locationNote": {
+            "th": "สยาม & เกาะรัตนโกสินทร์",
+            "en": "Siam & Rattanakosin"
+          },
+          "exif": {
+            "camera": "Sony α6000",
+            "lens": "E PZ 16-50mm F3.5-5.6 OSS",
+            "focalLength": "28mm",
+            "aperture": "f/4.5",
+            "shutter": "1/60s",
+            "iso": "ISO 1250",
+            "dateTaken": "2026-09-12"
+          }
+        },
+        {
+          "id": "dsc3180",
+          "urls": {
+            "thumb": "photos/real/dsc3180-thumb.webp",
+            "display": "photos/real/dsc3180-display.webp",
+            "master": "photos/real/dsc3180-master.jpg"
+          },
+          "width": 1369,
+          "height": 2048,
+          "layout": "split-right",
+          "title": {
+            "th": "สกายวอล์กตอนไม่มีคน",
+            "en": "Empty skywalk at night"
+          },
+          "storyNote": {
+            "th": "เดินขึ้นสกายวอล์กตอนดึกแล้วทั้งทางเดินโล่งหมดเลย เส้นไฟหลอดยาวตรงกลางดึงสายตาเข้าไปสุดทาง",
+            "en": "Elevated walkway late at night, stripped down to repeating metal ribs and overhead lights."
+          },
+          "caption": {
+            "th": "สกายวอล์กตอนไม่มีคน",
+            "en": "Empty skywalk at night"
+          },
+          "locationNote": {
+            "th": "สยาม & เกาะรัตนโกสินทร์",
+            "en": "Siam & Rattanakosin"
+          },
+          "exif": {
+            "camera": "Sony α6000",
+            "lens": "E PZ 16-50mm F3.5-5.6 OSS",
+            "focalLength": "26mm",
+            "aperture": "f/4.5",
+            "shutter": "1/60s",
+            "iso": "ISO 1600",
+            "dateTaken": "2026-09-12"
+          }
+        },
+        {
+          "id": "dsc3181",
+          "urls": {
+            "thumb": "photos/real/dsc3181-thumb.webp",
+            "display": "photos/real/dsc3181-display.webp",
+            "master": "photos/real/dsc3181-master.jpg"
+          },
+          "width": 1369,
+          "height": 2048,
+          "layout": "center-note",
+          "title": {
+            "th": "ทางโค้งสกายวอล์กจากมุมสูง",
+            "en": "Curved skywalk from above"
+          },
+          "storyNote": {
+            "th": "มองลงมาเห็นแนวทางเดินโค้งรับกับเสาไฟถนนข้างล่างท่ามกลางความมืด",
+            "en": "Looking down at the sweeping elevated walkway lit softly against the night street."
+          },
+          "caption": {
+            "th": "ทางโค้งสกายวอล์กจากมุมสูง",
+            "en": "Curved skywalk from above"
+          },
+          "locationNote": {
+            "th": "สยาม & เกาะรัตนโกสินทร์",
+            "en": "Siam & Rattanakosin"
+          },
+          "exif": {
+            "camera": "Sony α6000",
+            "lens": "E PZ 16-50mm F3.5-5.6 OSS",
+            "focalLength": "31mm",
+            "aperture": "f/4.5",
+            "shutter": "1/60s",
+            "iso": "ISO 2000",
+            "dateTaken": "2026-09-12"
+          }
+        },
+        {
+          "id": "dsc3230",
+          "urls": {
+            "thumb": "photos/real/dsc3230-thumb.webp",
+            "display": "photos/real/dsc3230-display.webp",
+            "master": "photos/real/dsc3230-master.jpg"
+          },
+          "width": 1368,
+          "height": 2048,
+          "layout": "full",
+          "title": {
+            "th": "สวนทางเดินกลางตึกสูง",
+            "en": "Pocket park between towers"
+          },
+          "storyNote": {
+            "th": "เช้าอีกวันเดินผ่านทางเดินปูนขาวที่มีต้นไม้เขียวชอุ่มขนาบข้างกลางดงตึกสูง",
+            "en": "Morning sunlight cutting across a quiet landscaped path between city high-rises."
+          },
+          "caption": {
+            "th": "สวนทางเดินกลางตึกสูง",
+            "en": "Pocket park between towers"
+          },
+          "locationNote": {
+            "th": "สยาม & เกาะรัตนโกสินทร์",
+            "en": "Siam & Rattanakosin"
+          },
+          "exif": {
+            "camera": "Sony α6000",
+            "lens": "E PZ 16-50mm F3.5-5.6 OSS",
+            "focalLength": "16mm",
+            "aperture": "f/4.5",
+            "shutter": "1/200s",
+            "iso": "ISO 100",
+            "dateTaken": "2026-09-13"
+          }
+        },
+        {
+          "id": "dsc4259",
+          "urls": {
+            "thumb": "photos/real/dsc4259-thumb.webp",
+            "display": "photos/real/dsc4259-display.webp",
+            "master": "photos/real/dsc4259-master.jpg"
+          },
+          "width": 1369,
+          "height": 2048,
+          "layout": "split-left",
+          "title": {
+            "th": "ริบบิ้นผ้ากับฟ้าทไวไลท์",
+            "en": "Hanging ribbons at blue hour"
+          },
+          "storyNote": {
+            "th": "เงยหน้าขึ้นไปเจอริบบิ้นสีส้มม่วงห้อยเรียงข้ามซอยพอดีตอนฟ้ากำลังเป็นสีน้ำเงินเข้ม",
+            "en": "Rows of colorful ribbons swaying across the lane just as the sky turned deep twilight blue."
+          },
+          "caption": {
+            "th": "ริบบิ้นผ้ากับฟ้าทไวไลท์",
+            "en": "Hanging ribbons at blue hour"
+          },
+          "locationNote": {
+            "th": "สยาม & เกาะรัตนโกสินทร์",
+            "en": "Siam & Rattanakosin"
+          },
+          "exif": {
+            "camera": "Sony α6000",
+            "lens": "E PZ 16-50mm F3.5-5.6 OSS",
+            "focalLength": "21mm",
+            "aperture": "f/4",
+            "shutter": "1/60s",
+            "iso": "ISO 200",
+            "dateTaken": "2026-09-19"
+          }
+        },
+        {
+          "id": "dsc4391",
+          "urls": {
+            "thumb": "photos/real/dsc4391-thumb.webp",
+            "display": "photos/real/dsc4391-display.webp",
+            "master": "photos/real/dsc4391-master.jpg"
+          },
+          "width": 1368,
+          "height": 2048,
+          "layout": "center-note",
+          "title": {
+            "th": "จิตรกรรมฝาผนังโบราณ",
+            "en": "Traditional mural painting"
+          },
+          "storyNote": {
+            "th": "เข้ามาชมภาพเขียนเล่าเรื่องโบราณบนผนังวิหาร สีสันยังเข้มและรายละเอียดคมชัดมาก",
+            "en": "Intricate traditional mural scenes painted in muted earth and gold pigments."
+          },
+          "caption": {
+            "th": "จิตรกรรมฝาผนังโบราณ",
+            "en": "Traditional mural painting"
+          },
+          "locationNote": {
+            "th": "สยาม & เกาะรัตนโกสินทร์",
+            "en": "Siam & Rattanakosin"
+          },
+          "exif": {
+            "camera": "Sony α6000",
+            "lens": "E PZ 16-50mm F3.5-5.6 OSS",
+            "focalLength": "16mm",
+            "aperture": "f/4",
+            "shutter": "1/60s",
+            "iso": "ISO 2500",
+            "dateTaken": "2026-09-19"
+          }
+        },
+        {
+          "id": "dsc4394",
+          "urls": {
+            "thumb": "photos/real/dsc4394-thumb.webp",
+            "display": "photos/real/dsc4394-display.webp",
+            "master": "photos/real/dsc4394-master.jpg"
+          },
+          "width": 1368,
+          "height": 2048,
+          "layout": "full",
+          "title": {
+            "th": "รายละเอียดหมู่เรือนไทยในจิตรกรรม",
+            "en": "Painted rooftops & figures"
+          },
+          "storyNote": {
+            "th": "ซูมดูใกล้ๆ เห็นลายหลังคาเรือนไทยและผู้คนในเรื่องราววาดไว้ละเอียดยิบ",
+            "en": "Closer detail of painted traditional pavilions and bustling tiny figures."
+          },
+          "caption": {
+            "th": "รายละเอียดหมู่เรือนไทยในจิตรกรรม",
+            "en": "Painted rooftops & figures"
+          },
+          "locationNote": {
+            "th": "สยาม & เกาะรัตนโกสินทร์",
+            "en": "Siam & Rattanakosin"
+          },
+          "exif": {
+            "camera": "Sony α6000",
+            "lens": "E PZ 16-50mm F3.5-5.6 OSS",
+            "focalLength": "16mm",
+            "aperture": "f/3.5",
+            "shutter": "1/60s",
+            "iso": "ISO 3200",
+            "dateTaken": "2026-09-19"
+          }
+        },
+        {
+          "id": "dsc4395",
+          "urls": {
+            "thumb": "photos/real/dsc4395-thumb.webp",
+            "display": "photos/real/dsc4395-display.webp",
+            "master": "photos/real/dsc4395-master.jpg"
+          },
+          "width": 1368,
+          "height": 2048,
+          "layout": "split-left",
+          "title": {
+            "th": "ฉากทัพช้างทัพม้าบนผนัง",
+            "en": "Cavalry & war elephants mural"
+          },
+          "storyNote": {
+            "th": "ลวดลายเส้นพู่กันวาดขบวนม้าและช้างศึกทรงเครื่องอย่างอ่อนช้อย",
+            "en": "Delicate brushwork depicting armored riders and war elephants."
+          },
+          "caption": {
+            "th": "ฉากทัพช้างทัพม้าบนผนัง",
+            "en": "Cavalry & war elephants mural"
+          },
+          "locationNote": {
+            "th": "สยาม & เกาะรัตนโกสินทร์",
+            "en": "Siam & Rattanakosin"
+          },
+          "exif": {
+            "camera": "Sony α6000",
+            "lens": "E PZ 16-50mm F3.5-5.6 OSS",
+            "focalLength": "17mm",
+            "aperture": "f/3.5",
+            "shutter": "1/60s",
+            "iso": "ISO 3200",
+            "dateTaken": "2026-09-19"
+          }
+        },
+        {
+          "id": "dsc4396",
+          "urls": {
+            "thumb": "photos/real/dsc4396-thumb.webp",
+            "display": "photos/real/dsc4396-display.webp",
+            "master": "photos/real/dsc4396-master.jpg"
+          },
+          "width": 1368,
+          "height": 2048,
+          "layout": "split-right",
+          "title": {
+            "th": "แสงนุ่มบนภาพเขียนเก่า",
+            "en": "Warm detail on the mural"
+          },
+          "storyNote": {
+            "th": "ลองเก็บมุมใกล้ขึ้นอีกนิดเพื่อดูรอยแตกลายงาและสีทองเก่าบนผนัง",
+            "en": "Tighter framing showing the aged patina and gold leaf accents."
+          },
+          "caption": {
+            "th": "แสงนุ่มบนภาพเขียนเก่า",
+            "en": "Warm detail on the mural"
+          },
+          "locationNote": {
+            "th": "สยาม & เกาะรัตนโกสินทร์",
+            "en": "Siam & Rattanakosin"
+          },
+          "exif": {
+            "camera": "Sony α6000",
+            "lens": "E PZ 16-50mm F3.5-5.6 OSS",
+            "focalLength": "16mm",
+            "aperture": "f/4",
+            "shutter": "1/60s",
+            "iso": "ISO 3200",
+            "dateTaken": "2026-09-19"
+          }
+        },
+        {
+          "id": "dsc4397",
+          "urls": {
+            "thumb": "photos/real/dsc4397-thumb.webp",
+            "display": "photos/real/dsc4397-display.webp",
+            "master": "photos/real/dsc4397-master.jpg"
+          },
+          "width": 1368,
+          "height": 2048,
+          "layout": "center-note",
+          "title": {
+            "th": "พระพักตร์พระนอนจากมุมเสา",
+            "en": "Reclining Buddha beside the pillar"
+          },
+          "storyNote": {
+            "th": "มองลอดช่องเสาสี่เหลี่ยมเข้าไปเห็นพระพักตร์สีทองสว่างท่ามกลางความมืดของวิหาร",
+            "en": "Gilded profile glimpsed between massive square temple pillars."
+          },
+          "caption": {
+            "th": "พระพักตร์พระนอนจากมุมเสา",
+            "en": "Reclining Buddha beside the pillar"
+          },
+          "locationNote": {
+            "th": "สยาม & เกาะรัตนโกสินทร์",
+            "en": "Siam & Rattanakosin"
+          },
+          "exif": {
+            "camera": "Sony α6000",
+            "lens": "E PZ 16-50mm F3.5-5.6 OSS",
+            "focalLength": "16mm",
+            "aperture": "f/4",
+            "shutter": "1/60s",
+            "iso": "ISO 1250",
+            "dateTaken": "2026-09-19"
+          }
+        },
+        {
+          "id": "dsc4398",
+          "urls": {
+            "thumb": "photos/real/dsc4398-thumb.webp",
+            "display": "photos/real/dsc4398-display.webp",
+            "master": "photos/real/dsc4398-master.jpg"
+          },
+          "width": 1368,
+          "height": 2048,
+          "layout": "full",
+          "title": {
+            "th": "รอยยิ้มสงบในแสงอุ่น",
+            "en": "Calm gilded face in warm light"
+          },
+          "storyNote": {
+            "th": "ขยับมุมหลบโคมไฟด้านบนให้เห็นลายเส้นรอบพระโอษฐ์และพระเกศาชัดขึ้น",
+            "en": "Shifted slightly to highlight the serene expression and golden sheen."
+          },
+          "caption": {
+            "th": "รอยยิ้มสงบในแสงอุ่น",
+            "en": "Calm gilded face in warm light"
+          },
+          "locationNote": {
+            "th": "สยาม & เกาะรัตนโกสินทร์",
+            "en": "Siam & Rattanakosin"
+          },
+          "exif": {
+            "camera": "Sony α6000",
+            "lens": "E PZ 16-50mm F3.5-5.6 OSS",
+            "focalLength": "16mm",
+            "aperture": "f/4",
+            "shutter": "1/60s",
+            "iso": "ISO 1250",
+            "dateTaken": "2026-09-19"
+          }
+        },
+        {
           "id": "dsc4399",
           "urls": {
             "thumb": "photos/real/dsc4399-thumb.webp",
             "display": "photos/real/dsc4399-display.webp",
             "master": "photos/real/dsc4399-master.jpg"
           },
-          "width": 1603,
-          "height": 2400,
-          "layout": "center-note",
+          "width": 1369,
+          "height": 2048,
+          "layout": "split-left",
           "title": {
-            "th": "พระพักตร์พระนอนยามแสงนุ่ม",
-            "en": "Reclining Buddha in Quiet Light"
+            "th": "พระพักตร์พระนอนมุมกว้าง 16mm",
+            "en": "Reclining Buddha at 16mm"
           },
           "storyNote": {
-            "th": "ช่วงท้ายๆ ก่อนปิดวิหาร คนเริ่มซาลงแล้วเลยได้มุมเงยขึ้นไปใกล้ๆ ที่มุม 16mm",
-            "en": "Near closing time when the hall grew quiet, framed wide at 16mm."
+            "th": "ใช้ระยะกว้างสุด 16mm เก็บทั้งพระพักตร์และลวดลายมุกบนเพดานวิหาร",
+            "en": "Framed wide at 16mm to capture both the golden face and inlaid ceiling."
           },
           "caption": {
-            "th": "พระวิหารพระพุทธไสยาสน์ วัดโพธิ์",
-            "en": "Reclining Buddha Hall, Wat Pho."
+            "th": "พระพักตร์พระนอนมุมกว้าง 16mm",
+            "en": "Reclining Buddha at 16mm"
           },
           "locationNote": {
-            "th": "วัดโพธิ์",
-            "en": "Wat Pho"
+            "th": "สยาม & เกาะรัตนโกสินทร์",
+            "en": "Siam & Rattanakosin"
           },
           "exif": {
             "camera": "Sony α6000",
@@ -784,12 +2512,12 @@
       "id": "story-jj-prachin",
       "slug": "chatuchak-to-prachinburi",
       "title": {
-        "th": "เดินเล่นจตุจักร สวนสิริกิติ์ แล้วนั่งรถไฟไปปราจีนบุรี",
-        "en": "Chatuchak Alleys & Out to Prachinburi"
+        "th": "เดินเล่นจตุจักร สวนสิริกิติ์ แล้วไปปราจีนบุรี",
+        "en": "Chatuchak, Queen Sirikit Park & Prachinburi"
       },
       "subtitle": {
         "th": "ซอยของแต่งบ้าน กราฟฟิตี้ข้างทาง สะพานลอย และซุ้มสถานีรถไฟต่างจังหวัด",
-        "en": "Craft stalls, roadside street art, sunlit overpasses, and a provincial train station."
+        "en": "Market aisles, concrete-lot murals, sunlit footbridges, and Prachinburi station."
       },
       "location": {
         "th": "จตุจักร, กรุงเทพฯ & ปราจีนบุรี",
@@ -800,12 +2528,12 @@
       "motif": "northern-mist",
       "coverPhotoId": "dsc4799",
       "intro": {
-        "th": "วันอากาศแจ่มๆ แวะเดินลัดเลาะจากตลาดนัดจตุจักรออกไปแถวสวนสมเด็จพระนางเจ้าสิริกิติ์ฯ เจอกราฟฟิตี้สวยๆ ตามกำแพงข้างทางหลายจุด ก่อนจะปิดท้ายด้วยภาพหน้าสถานีรถไฟปราจีนบุรีตอนแดดบ่ายกำลังสวย",
-        "en": "A bright clear day wandering out from Chatuchak market toward Queen Sirikit Park, spotting wall murals along quiet concrete lots before arriving at Prachinburi train station in crisp afternoon sun."
+        "th": "วันแดดดีๆ แวะเดินตั้งแต่ซอยของแต่งบ้านในจตุจักร ลัดเลาะดูภาพพ่นกำแพงข้างถนน เดินข้ามสะพานลอยไปสวนสมเด็จพระนางเจ้าสิริกิติ์ฯ จนไปปิดทริปที่สถานีรถไฟปราจีนบุรี",
+        "en": "A bright day wandering from Chatuchak’s craft lanes past roadside graffiti and over footbridges toward Queen Sirikit Park, ending at Prachinburi station."
       },
       "outro": {
-        "th": "บางทีรูปที่ดีที่สุดก็ไม่ได้อยู่ในจุดแลนด์มาร์ก แต่อยู่ตรงข้างทางที่เดินผ่านแบบไม่ได้วางแผน",
-        "en": "Half the frames I end up keeping come from unremarkable side streets walked without a plan."
+        "th": "บางทีรูปที่ดีที่สุดก็อยู่ตรงข้างทางที่เดินผ่านแบบไม่ได้วางแผนนี่แหละ",
+        "en": "Often the frames worth keeping are right along side streets walked without a plan."
       },
       "photos": [
         {
@@ -815,24 +2543,24 @@
             "display": "photos/real/dsc4799-display.webp",
             "master": "photos/real/dsc4799-master.jpg"
           },
-          "width": 2400,
-          "height": 1603,
-          "layout": "full",
+          "width": 2048,
+          "height": 1369,
+          "layout": "center-note",
           "title": {
             "th": "ถึงแล้ว สถานีรถไฟปราจีนบุรี",
             "en": "Prachinburi Railway Station"
           },
           "storyNote": {
-            "th": "ชอบซุ้มประตูสีเหลืองกับป้ายสถานีรถไฟไทยทรงนี้มาก ต้นลีลาวดีข้างหน้ากำลังออกดอกขาวเต็มต้นตัดกับหลังคากระเบื้องแดงและฟ้าใสพอดี",
-            "en": "Love the yellow steel arch and classic red-white Thai station sign framed by blooming frangipani trees."
+            "th": "ชอบซุ้มประตูสีเหลืองกับป้ายสถานีรถไฟไทยทรงนี้มาก ต้นลีลาวดีข้างหน้าออกดอกขาวตัดกับฟ้าใสพอดี",
+            "en": "Yellow steel arch and classic Thai station sign framed by blooming frangipani trees."
           },
           "caption": {
-            "th": "ด้านหน้าสถานีรถไฟปราจีนบุรี",
-            "en": "Entrance to Prachinburi station."
+            "th": "ถึงแล้ว สถานีรถไฟปราจีนบุรี",
+            "en": "Prachinburi Railway Station"
           },
           "locationNote": {
-            "th": "ปราจีนบุรี",
-            "en": "Prachinburi"
+            "th": "จตุจักร",
+            "en": "Chatuchak & Prachinburi"
           },
           "exif": {
             "camera": "Sony α6000",
@@ -845,66 +2573,30 @@
           }
         },
         {
-          "id": "dsc4758",
-          "urls": {
-            "thumb": "photos/real/dsc4758-thumb.webp",
-            "display": "photos/real/dsc4758-display.webp",
-            "master": "photos/real/dsc4758-master.jpg"
-          },
-          "width": 2400,
-          "height": 1603,
-          "layout": "split-left",
-          "title": {
-            "th": "ภาพวาดบนผนังข้างตลาด",
-            "en": "Street Mural Behind the Market"
-          },
-          "storyNote": {
-            "th": "เดินผ่านมุมตึกแล้วเจอภาพวาดตุ๊กตุ๊กกับผู้หญิงทัดดอกไม้เต็มกำแพง สีสดมากแม้ไม่ได้แต่งเพิ่มเยอะ",
-            "en": "Turned a corner behind the stalls and found this wall mural of a vintage tuk-tuk and floral portrait."
-          },
-          "caption": {
-            "th": "แถวจตุจักร",
-            "en": "Near Chatuchak."
-          },
-          "locationNote": {
-            "th": "จตุจักร",
-            "en": "Chatuchak"
-          },
-          "exif": {
-            "camera": "Sony α6000",
-            "lens": "E PZ 16-50mm F3.5-5.6 OSS",
-            "focalLength": "25mm",
-            "aperture": "f/4.5",
-            "shutter": "1/800s",
-            "iso": "ISO 200",
-            "dateTaken": "2026-09-29"
-          }
-        },
-        {
           "id": "dsc4754",
           "urls": {
             "thumb": "photos/real/dsc4754-thumb.webp",
             "display": "photos/real/dsc4754-display.webp",
             "master": "photos/real/dsc4754-master.jpg"
           },
-          "width": 1603,
-          "height": 2400,
-          "layout": "split-right",
+          "width": 1369,
+          "height": 2048,
+          "layout": "split-left",
           "title": {
             "th": "ตรอกของแต่งบ้านและจักสาน",
-            "en": "The Basketry & Antique Lane"
+            "en": "Basketry & antique lane"
           },
           "storyNote": {
-            "th": "ซอยแคบๆ ที่มีทั้งตะกร้าหวาย โคมไฟ และของสะสมแขวนเต็มเพดานจนแทบไม่มีที่ว่าง",
-            "en": "A narrow market aisle packed floor to ceiling with woven baskets, lamps, and old curios."
+            "th": "ซอยแคบๆ ในจตุจักรที่มีทั้งตะกร้าหวาย โคมไฟ และของสะสมแขวนเต็มเพดาน",
+            "en": "Narrow Chatuchak aisle packed floor to ceiling with woven baskets and hanging lamps."
           },
           "caption": {
-            "th": "ตลาดนัดจตุจักร",
-            "en": "Chatuchak Weekend Market."
+            "th": "ตรอกของแต่งบ้านและจักสาน",
+            "en": "Basketry & antique lane"
           },
           "locationNote": {
             "th": "จตุจักร",
-            "en": "Chatuchak"
+            "en": "Chatuchak & Prachinburi"
           },
           "exif": {
             "camera": "Sony α6000",
@@ -917,30 +2609,390 @@
           }
         },
         {
+          "id": "dsc4758",
+          "urls": {
+            "thumb": "photos/real/dsc4758-thumb.webp",
+            "display": "photos/real/dsc4758-display.webp",
+            "master": "photos/real/dsc4758-master.jpg"
+          },
+          "width": 2048,
+          "height": 1369,
+          "layout": "split-right",
+          "title": {
+            "th": "ภาพวาดบนผนังข้างตลาด",
+            "en": "Street mural behind the stalls"
+          },
+          "storyNote": {
+            "th": "เดินผ่านมุมตึกเจอภาพวาดตุ๊กตุ๊กกับผู้หญิงทัดดอกไม้เต็มกำแพง สีสดมาก",
+            "en": "Wall mural of a vintage tuk-tuk and floral portrait tucked behind the market."
+          },
+          "caption": {
+            "th": "ภาพวาดบนผนังข้างตลาด",
+            "en": "Street mural behind the stalls"
+          },
+          "locationNote": {
+            "th": "จตุจักร",
+            "en": "Chatuchak & Prachinburi"
+          },
+          "exif": {
+            "camera": "Sony α6000",
+            "lens": "E PZ 16-50mm F3.5-5.6 OSS",
+            "focalLength": "25mm",
+            "aperture": "f/4.5",
+            "shutter": "1/800s",
+            "iso": "ISO 200",
+            "dateTaken": "2026-09-29"
+          }
+        },
+        {
+          "id": "dsc4765",
+          "urls": {
+            "thumb": "photos/real/dsc4765-thumb.webp",
+            "display": "photos/real/dsc4765-display.webp",
+            "master": "photos/real/dsc4765-master.jpg"
+          },
+          "width": 1368,
+          "height": 2048,
+          "layout": "center-note",
+          "title": {
+            "th": "รูปปั้นนางอัปสรเทินพานริมทาง",
+            "en": "Bronze fountain statue"
+          },
+          "storyNote": {
+            "th": "รูปปั้นสำริดถือกระถางต้นไม้ตั้งอยู่ริมรั้วถนนหน้าตลาด",
+            "en": "Weathered bronze statue holding a planter beside the street fence."
+          },
+          "caption": {
+            "th": "รูปปั้นนางอัปสรเทินพานริมทาง",
+            "en": "Bronze fountain statue"
+          },
+          "locationNote": {
+            "th": "จตุจักร",
+            "en": "Chatuchak & Prachinburi"
+          },
+          "exif": {
+            "camera": "Sony α6000",
+            "lens": "E PZ 16-50mm F3.5-5.6 OSS",
+            "focalLength": "50mm",
+            "aperture": "f/5.6",
+            "shutter": "1/800s",
+            "iso": "ISO 250",
+            "dateTaken": "2026-09-29"
+          }
+        },
+        {
+          "id": "dsc4777",
+          "urls": {
+            "thumb": "photos/real/dsc4777-thumb.webp",
+            "display": "photos/real/dsc4777-display.webp",
+            "master": "photos/real/dsc4777-master.jpg"
+          },
+          "width": 2048,
+          "height": 1368,
+          "layout": "full",
+          "title": {
+            "th": "สะพานลอยหน้าเจเจมอลล์",
+            "en": "Overpass facing JJ Mall"
+          },
+          "storyNote": {
+            "th": "เดินออกมาหน้าถนนใหญ่ เห็นสะพานลอยพาดข้ามไปฝั่งห้างและแนวร้านค้าด้านล่าง",
+            "en": "Main road overpass crossing toward JJ Mall and rows of shophouses."
+          },
+          "caption": {
+            "th": "สะพานลอยหน้าเจเจมอลล์",
+            "en": "Overpass facing JJ Mall"
+          },
+          "locationNote": {
+            "th": "จตุจักร",
+            "en": "Chatuchak & Prachinburi"
+          },
+          "exif": {
+            "camera": "Sony α6000",
+            "lens": "E PZ 16-50mm F3.5-5.6 OSS",
+            "focalLength": "41mm",
+            "aperture": "f/5.6",
+            "shutter": "1/800s",
+            "iso": "ISO 125",
+            "dateTaken": "2026-09-29"
+          }
+        },
+        {
+          "id": "dsc4778",
+          "urls": {
+            "thumb": "photos/real/dsc4778-thumb.webp",
+            "display": "photos/real/dsc4778-display.webp",
+            "master": "photos/real/dsc4778-master.jpg"
+          },
+          "width": 2048,
+          "height": 1369,
+          "layout": "split-left",
+          "title": {
+            "th": "กราฟฟิตี้บนประตูม้วนเหล็ก",
+            "en": "Graffiti on corrugated shutters"
+          },
+          "storyNote": {
+            "th": "ตัวอักษรพ่นสีสเปรย์ทับประตูเหล็กม้วนเก่าๆ ตรงมุมตึก",
+            "en": "Layered spray-paint tags across weathered corrugated steel shutters."
+          },
+          "caption": {
+            "th": "กราฟฟิตี้บนประตูม้วนเหล็ก",
+            "en": "Graffiti on corrugated shutters"
+          },
+          "locationNote": {
+            "th": "จตุจักร",
+            "en": "Chatuchak & Prachinburi"
+          },
+          "exif": {
+            "camera": "Sony α6000",
+            "lens": "E PZ 16-50mm F3.5-5.6 OSS",
+            "focalLength": "16mm",
+            "aperture": "f/3.5",
+            "shutter": "1/800s",
+            "iso": "ISO 160",
+            "dateTaken": "2026-09-29"
+          }
+        },
+        {
+          "id": "dsc4786",
+          "urls": {
+            "thumb": "photos/real/dsc4786-thumb.webp",
+            "display": "photos/real/dsc4786-display.webp",
+            "master": "photos/real/dsc4786-master.jpg"
+          },
+          "width": 2048,
+          "height": 1368,
+          "layout": "split-right",
+          "title": {
+            "th": "ทางเท้ากว้างและเสาไฟริมลาน",
+            "en": "Wide sidewalk beside the lot"
+          },
+          "storyNote": {
+            "th": "แดดช่วงสายส่องลงบนทางเท้าปูใหม่กับกองอิฐบล็อกริมถนนโล่งๆ",
+            "en": "Bright morning sun across a freshly tiled sidewalk and stacked paving blocks."
+          },
+          "caption": {
+            "th": "ทางเท้ากว้างและเสาไฟริมลาน",
+            "en": "Wide sidewalk beside the lot"
+          },
+          "locationNote": {
+            "th": "จตุจักร",
+            "en": "Chatuchak & Prachinburi"
+          },
+          "exif": {
+            "camera": "Sony α6000",
+            "lens": "E PZ 16-50mm F3.5-5.6 OSS",
+            "focalLength": "31mm",
+            "aperture": "f/5",
+            "shutter": "1/800s",
+            "iso": "ISO 100",
+            "dateTaken": "2026-09-29"
+          }
+        },
+        {
+          "id": "dsc4787",
+          "urls": {
+            "thumb": "photos/real/dsc4787-thumb.webp",
+            "display": "photos/real/dsc4787-display.webp",
+            "master": "photos/real/dsc4787-master.jpg"
+          },
+          "width": 2048,
+          "height": 1369,
+          "layout": "center-note",
+          "title": {
+            "th": "กรอบเหล็กสีส้มกลางลานโล่ง",
+            "en": "Orange steel frame in the lot"
+          },
+          "storyNote": {
+            "th": "โครงเหล็กสีส้มตั้งโดดๆ อยู่กลางลานปูน เหมือนเป็นกรอบรูปว่างๆ รอให้ท้องฟ้ามาเติม",
+            "en": "A lone orange metal frame standing in an empty lot like an open picture frame."
+          },
+          "caption": {
+            "th": "กรอบเหล็กสีส้มกลางลานโล่ง",
+            "en": "Orange steel frame in the lot"
+          },
+          "locationNote": {
+            "th": "จตุจักร",
+            "en": "Chatuchak & Prachinburi"
+          },
+          "exif": {
+            "camera": "Sony α6000",
+            "lens": "E PZ 16-50mm F3.5-5.6 OSS",
+            "focalLength": "31mm",
+            "aperture": "f/5",
+            "shutter": "1/800s",
+            "iso": "ISO 100",
+            "dateTaken": "2026-09-29"
+          }
+        },
+        {
+          "id": "dsc4790",
+          "urls": {
+            "thumb": "photos/real/dsc4790-thumb.webp",
+            "display": "photos/real/dsc4790-display.webp",
+            "master": "photos/real/dsc4790-master.jpg"
+          },
+          "width": 2048,
+          "height": 1368,
+          "layout": "full",
+          "title": {
+            "th": "กำแพงกราฟฟิตี้ยามแดดจ้า",
+            "en": "Mural wall across the concrete lot"
+          },
+          "storyNote": {
+            "th": "กำแพงยาวด้านหลังลานปูนเต็มไปด้วยลายกราฟฟิตี้หลากสีใต้ร่มไม้ใหญ่",
+            "en": "Long concrete wall covered in bright street art beneath tall green trees."
+          },
+          "caption": {
+            "th": "กำแพงกราฟฟิตี้ยามแดดจ้า",
+            "en": "Mural wall across the concrete lot"
+          },
+          "locationNote": {
+            "th": "จตุจักร",
+            "en": "Chatuchak & Prachinburi"
+          },
+          "exif": {
+            "camera": "Sony α6000",
+            "lens": "E PZ 16-50mm F3.5-5.6 OSS",
+            "focalLength": "50mm",
+            "aperture": "f/5.6",
+            "shutter": "1/800s",
+            "iso": "ISO 100",
+            "dateTaken": "2026-09-29"
+          }
+        },
+        {
+          "id": "dsc4791",
+          "urls": {
+            "thumb": "photos/real/dsc4791-thumb.webp",
+            "display": "photos/real/dsc4791-display.webp",
+            "master": "photos/real/dsc4791-master.jpg"
+          },
+          "width": 2048,
+          "height": 1368,
+          "layout": "split-left",
+          "title": {
+            "th": "ลานกว้างกับกำแพงภาพพ่น",
+            "en": "Open lot & painted wall"
+          },
+          "storyNote": {
+            "th": "ถอยออกมาอีกก้าวเพื่อเก็บทั้งลานกว้างๆ กับพื้นหญ้าแซมปูนด้านหน้า",
+            "en": "Stepped back to include the wide sunlit concrete expanse in front of the murals."
+          },
+          "caption": {
+            "th": "ลานกว้างกับกำแพงภาพพ่น",
+            "en": "Open lot & painted wall"
+          },
+          "locationNote": {
+            "th": "จตุจักร",
+            "en": "Chatuchak & Prachinburi"
+          },
+          "exif": {
+            "camera": "Sony α6000",
+            "lens": "E PZ 16-50mm F3.5-5.6 OSS",
+            "focalLength": "50mm",
+            "aperture": "f/5.6",
+            "shutter": "1/800s",
+            "iso": "ISO 125",
+            "dateTaken": "2026-09-29"
+          }
+        },
+        {
+          "id": "dsc4792",
+          "urls": {
+            "thumb": "photos/real/dsc4792-thumb.webp",
+            "display": "photos/real/dsc4792-display.webp",
+            "master": "photos/real/dsc4792-master.jpg"
+          },
+          "width": 1368,
+          "height": 2048,
+          "layout": "split-right",
+          "title": {
+            "th": "กองวัสดุก่อสร้างใต้แนวต้นไม้",
+            "en": "Shaded roadside lane"
+          },
+          "storyNote": {
+            "th": "ป้ายบอกทางสีเขียวข้างทางร่มๆ มีถังสีแดงและกองอิฐวางริมฟุตปาธ",
+            "en": "Quiet shaded street corner with a green highway sign and stacked bricks."
+          },
+          "caption": {
+            "th": "กองวัสดุก่อสร้างใต้แนวต้นไม้",
+            "en": "Shaded roadside lane"
+          },
+          "locationNote": {
+            "th": "จตุจักร",
+            "en": "Chatuchak & Prachinburi"
+          },
+          "exif": {
+            "camera": "Sony α6000",
+            "lens": "E PZ 16-50mm F3.5-5.6 OSS",
+            "focalLength": "36mm",
+            "aperture": "f/5.6",
+            "shutter": "1/800s",
+            "iso": "ISO 200",
+            "dateTaken": "2026-09-29"
+          }
+        },
+        {
+          "id": "dsc4793",
+          "urls": {
+            "thumb": "photos/real/dsc4793-thumb.webp",
+            "display": "photos/real/dsc4793-display.webp",
+            "master": "photos/real/dsc4793-master.jpg"
+          },
+          "width": 1368,
+          "height": 2048,
+          "layout": "center-note",
+          "title": {
+            "th": "บันไดสะพานลอยเส้นสีเหลือง",
+            "en": "Yellow-striped overpass stairs"
+          },
+          "storyNote": {
+            "th": "แนวเส้นสีเหลืองนำสายตาขึ้นบันไดปูนไปหาพุ่มไม้สีเขียวข้างบน",
+            "en": "Crisp yellow guide stripe climbing concrete steps toward the treetops."
+          },
+          "caption": {
+            "th": "บันไดสะพานลอยเส้นสีเหลือง",
+            "en": "Yellow-striped overpass stairs"
+          },
+          "locationNote": {
+            "th": "จตุจักร",
+            "en": "Chatuchak & Prachinburi"
+          },
+          "exif": {
+            "camera": "Sony α6000",
+            "lens": "E PZ 16-50mm F3.5-5.6 OSS",
+            "focalLength": "31mm",
+            "aperture": "f/5",
+            "shutter": "1/800s",
+            "iso": "ISO 100",
+            "dateTaken": "2026-09-29"
+          }
+        },
+        {
           "id": "dsc4796",
           "urls": {
             "thumb": "photos/real/dsc4796-thumb.webp",
             "display": "photos/real/dsc4796-display.webp",
             "master": "photos/real/dsc4796-master.jpg"
           },
-          "width": 1603,
-          "height": 2400,
-          "layout": "split-left",
+          "width": 1369,
+          "height": 2048,
+          "layout": "full",
           "title": {
             "th": "เส้นสีเหลืองบนสะพานลอย",
-            "en": "Yellow Line Across the Overpass"
+            "en": "Yellow line across the footbridge"
           },
           "storyNote": {
-            "th": "ยืนอยู่กลางสะพานลอยพอดี เห็นเส้นแบ่งสีเหลืองทอดยาวตรงดิ่งเข้าไปในพุ่มไม้เขียวๆ ข้างหน้า",
-            "en": "Standing dead-center on the footbridge looking along the yellow stripe straight into the trees."
+            "th": "ยืนอยู่กลางสะพานลอยพอดี เส้นสีเหลืองพุ่งตรงเข้าไปในแนวต้นไม้ข้างหน้า",
+            "en": "Standing dead-center on the footbridge looking along the yellow line into the canopy."
           },
           "caption": {
-            "th": "ทางเดินข้ามถนนไปสวน",
-            "en": "Footbridge leading toward the park."
+            "th": "เส้นสีเหลืองบนสะพานลอย",
+            "en": "Yellow line across the footbridge"
           },
           "locationNote": {
             "th": "จตุจักร",
-            "en": "Chatuchak"
+            "en": "Chatuchak & Prachinburi"
           },
           "exif": {
             "camera": "Sony α6000",
@@ -953,30 +3005,66 @@
           }
         },
         {
+          "id": "dsc4797",
+          "urls": {
+            "thumb": "photos/real/dsc4797-thumb.webp",
+            "display": "photos/real/dsc4797-display.webp",
+            "master": "photos/real/dsc4797-master.jpg"
+          },
+          "width": 2048,
+          "height": 1368,
+          "layout": "split-left",
+          "title": {
+            "th": "ป้ายรถเมล์หลังคาน้ำเงินจากมุมสูง",
+            "en": "Blue-roofed bus stop from above"
+          },
+          "storyNote": {
+            "th": "มองลงมาจากสะพานลอยเห็นมอเตอร์ไซค์วิ่งผ่านป้ายรถเมล์หลังคาสีน้ำเงินสด",
+            "en": "Looking down from the bridge as a motorbike passes a bright blue bus shelter."
+          },
+          "caption": {
+            "th": "ป้ายรถเมล์หลังคาน้ำเงินจากมุมสูง",
+            "en": "Blue-roofed bus stop from above"
+          },
+          "locationNote": {
+            "th": "จตุจักร",
+            "en": "Chatuchak & Prachinburi"
+          },
+          "exif": {
+            "camera": "Sony α6000",
+            "lens": "E PZ 16-50mm F3.5-5.6 OSS",
+            "focalLength": "50mm",
+            "aperture": "f/5.6",
+            "shutter": "1/800s",
+            "iso": "ISO 200",
+            "dateTaken": "2026-09-29"
+          }
+        },
+        {
           "id": "dsc4798",
           "urls": {
             "thumb": "photos/real/dsc4798-thumb.webp",
             "display": "photos/real/dsc4798-display.webp",
             "master": "photos/real/dsc4798-master.jpg"
           },
-          "width": 2400,
-          "height": 1603,
+          "width": 2048,
+          "height": 1369,
           "layout": "split-right",
           "title": {
             "th": "หน้าสวนสมเด็จพระนางเจ้าสิริกิติ์ฯ",
-            "en": "Queen Sirikit Park Gate"
+            "en": "Queen Sirikit Park gate"
           },
           "storyNote": {
-            "th": "เงาต้นไม้พาดลงบนป้ายหินอ่อนหน้าสวนพอดี แวะนั่งพักหลบแดดตรงนี้ก่อนกลับ",
-            "en": "Tree shadows falling across the carved stone entrance gate before stopping to rest in the shade."
+            "th": "เงาต้นไม้พาดลงบนป้ายหินอ่อนหน้าสวนพอดี แวะนั่งพักหลบแดดตรงนี้",
+            "en": "Tree shadows stretching across the carved stone entrance gate to the park."
           },
           "caption": {
-            "th": "สวนสมเด็จพระนางเจ้าสิริกิติ์ฯ",
-            "en": "H.M. Queen Sirikit Park."
+            "th": "หน้าสวนสมเด็จพระนางเจ้าสิริกิติ์ฯ",
+            "en": "Queen Sirikit Park gate"
           },
           "locationNote": {
             "th": "จตุจักร",
-            "en": "Chatuchak"
+            "en": "Chatuchak & Prachinburi"
           },
           "exif": {
             "camera": "Sony α6000",
